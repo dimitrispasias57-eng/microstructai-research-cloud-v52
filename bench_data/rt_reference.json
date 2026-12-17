@@ -1,0 +1,30 @@
+{
+  "doi": "10.6084/m9.figshare.7771184.v2",
+  "sha256": "5c323ea75bf7eeb2a28d922730772d50270dd872d6957e60d6062663f3628fb3",
+  "events": 22000,
+  "mask_matches": 22000,
+  "constant_images": 1,
+  "constant_masks": 0,
+  "pixel_size_in_file": 0.34,
+  "comparisons": {
+    "area_msd": {
+      "maximum_error": 0.0,
+      "median_error": 0.0,
+      "within_1e_6": 22000,
+      "exact": 22000
+    },
+    "area_cvx": {
+      "maximum_error": 0.0,
+      "median_error": 0.0,
+      "within_1e_6": 22000,
+      "exact": 22000
+    },
+    "circ": {
+      "maximum_error": 4.160905286987315e-08,
+      "median_error": 1.5008406295535792e-08,
+      "within_1e_6": 22000,
+      "exact": 0
+    }
+  },
+  "scope": "RT-DC software geometry check only. No independent stiffness measurement. Do not apply the pixel size to EMBIO."
+}

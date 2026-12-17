@@ -3,6 +3,46 @@
 This independent research candidate builds on v5.1. The earlier 26 hosted
 workflow passes apply to v5.1. This candidate has its own acceptance record.
 
+## Public data checks
+
+The homepage opens four bounded research workflows. No user-supplied weights
+or remote inference calls are supported. Download each result on its page.
+User uploads, review histories and study outputs belong to the browser session.
+Clear this session removes those records. The public archive is read-only.
+
+* **DPC archive** contains 200 derived grayscale crops, 125 model masks and
+  75 withheld outcomes. The 49 cases for which historical Astra-M2 abstained
+  and Cellpose proposed a mask have AI visual comments. The reviewer compared
+  each magnified crop, mask and outline. The assessment was exploratory and
+  unblinded. It grants no human approval and cannot populate Native tracking.
+  Published Cellpose outlines influenced crop selection. Overlap with them
+  does not measure independent accuracy. Historical M2 outputs stay separate.
+* **New DPC crop** runs the checksum-verified sickle20230404 weights through
+  Cellpose 2.3.2 on CPU. The model accepts one centred grayscale PNG with
+  20–256 pixels per side, up to 1 MiB. Only an instance containing the central
+  pixel and clear of all four edges is returned. The original source hash
+  identifies input bytes. The ZIP includes a lossless grayscale rendering
+  without input metadata. The binary output, panel, AI provenance where
+  applicable and session review history have separate entries or fields.
+* **Motion study** repeats the grouped two-class experiment on 284 example
+  strips from [Darrin et al.](https://doi.org/10.1038/s41598-023-27718-w),
+  [Stage 2](https://github.com/icannos/redbloodcells_disease_classification/tree/470fa075405b1271919f1b4550797166b1d6fbe2/Stage_2/data).
+  Only derived measurements and recoded groups are included. Each 31 × 31
+  tile is weighted by squared contrast against its border median, normalized
+  to unit sum. The two components of the normalized quadrupole are the
+  variance difference and twice the covariance divided by total variance.
+  The full table contains means and population SDs of quadrupole magnitude,
+  total variance, consecutive quadrupole distance and consecutive L1 contrast
+  distance in that order. The first-tile comparison uses only magnitude and
+  variance. Three filename-prefix groups are held out in turn. No verified
+  donor grouping, raw video timing or general aggregation label is implied.
+* **RT-DC geometry** checks every published contour against the corresponding
+  reference mask hash and area descriptors. The compressed table contains
+  byte deltas, offsets, mask digests and features derived from reticulocytes.rtdc,
+  [Rosendahl et al.](https://doi.org/10.6084/m9.figshare.7771184.v2), CC0.
+  The measured quantities are geometry only. Stiffness needs a separate paired
+  endpoint. Camera scale needs a micrometer imaged on that particular setup.
+
 ## Research workbench
 
 The workbench provides paired review agreement, complete recording summaries,
@@ -136,8 +176,13 @@ Native training source: erythroSight, Shrestha et al. (2024), FRDR DOI
 Reference-outline rasterisation, centred cropping, train-only augmentation and
 from-scratch model training were performed. References were published Cellpose
 outlines, not manual ground truth. No Cellpose weights or Astra outputs were used
-for training. Dataset authors do not endorse the app. No raw biological images,
-participant mappings, reviewer identities or credentials are distributed.
+for Native training. The separate public DPC workflow includes the unchanged
+sickle20230404 weights and derived public crops from the same FRDR deposit,
+plus new masks and AI commentary. Credit to Pranav Shrestha, Hongquan Li,
+Manu Prakash, Hayley Merkeley, Videsh Kapoor, Rajan Pande and Boris Stoeber
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Dataset authors do not endorse the app. No private images, participant
+mappings, human reviewer identities or credentials are distributed.
 
 MicroStructAI code is the project owner's existing research software. This release grants no additional licence for historical code.
 Dependencies retain their own licences. PyTorch, NumPy, SciPy, scikit-image,

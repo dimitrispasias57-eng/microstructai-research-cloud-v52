@@ -11,12 +11,13 @@ import reporting as rpt
 import extensions as ext
 import extended_ui as xui
 import workbench
+import bench_ui
 
 st.set_page_config(page_title='MicroStructAI · Research Cloud',page_icon='🔬',layout='wide')
 MODES=['Home','RBC Morphology','RBC Aggregation / Spatial Structure','Temporal / Video Analysis','Deformation / Dynamic Morphology','General Structural Analysis','Ground-Truth / Validation','Reports / Exports','Scientific foundation','Evidence & limitations']
 BADGES={MODES[1]:'SUPERVISED RUO — INTERNALLY VALIDATED',MODES[2]:'RESEARCH / EXPLORATORY STRUCTURAL ANALYSIS',MODES[3]:'RESEARCH USE — TEMPORAL STRUCTURAL ANALYSIS',MODES[4]:'IMAGE-DERIVED DEFORMATION / DYNAMIC MORPHOLOGY',MODES[5]:'GENERAL RESEARCH STRUCTURAL ANALYSIS',MODES[6]:'RESEARCH REFERENCE COMPARISON — REFERENCE QUALITY IS USER-SUPPLIED'}
 LIMITS={MODES[1]:'Centred native 96 × 96 grayscale DPC single-cell crops only. Internal evidence is MIXED; mandatory human approval. Not universal segmentation.',MODES[2]:'Image-derived RBC aggregation/spatial-structure metrics. Independent rheological validation has not been established (NO_DEFENSIBLE_PAIRING). Not RheoScan equivalence, diagnosis or yield stress.',MODES[3]:'Recording-relative structural trajectories. Frames are not independent cells. Event-relative timing requires documented time, event and baseline support.',MODES[4]:'Not validated as direct membrane stiffness or mechanical deformability measurement. Supplied same-cell identity is required; no automatic tracking or mechanical inference.',MODES[5]:'Connected regions are not recognised physical objects. Generic experimental threshold proposals require review. Xi is not automatically particle or aggregate diameter.',MODES[6]:'Agreement with a supplied reference is not automatically independent segmentation ground truth. Native-pixel comparisons only; no silent registration or repair.'}
-MODES=MODES+list(xui.NAMES)+[workbench.NAME]
+MODES=MODES+list(xui.NAMES)+[workbench.NAME,bench_ui.NAME]
 BADGES.update(xui.BADGES);LIMITS.update(xui.LIMITS)
 if 'session_id' not in st.session_state:st.session_state.session_id=str(uuid.uuid4())
 if 'exports' not in st.session_state:st.session_state.exports={}
@@ -597,6 +598,7 @@ def acceptance_status():
 def home():
     st.title('MicroStructAI');st.subheader('Quantitative Microscopy & RBC Image Analysis');st.caption('Research Use Only · Research Cloud v5.2 · Candidate')
     acceptance_status()
+    bench_ui.introduction()
     st.write('Choose an analysis in the sidebar. For a tracked cell, review each frame in **RBC Morphology**, then choose **Approved native observations** in **Deformation / Dynamic Morphology**. The report includes the full Native review history.')
     st.info('Camera calibration is available in the sidebar. Compare candidate settings, inspect control overlays and download a research preset. No preset is applied automatically.')
     for start in (1,4):
@@ -615,6 +617,7 @@ try:
     if mode in MODES[1:7] or mode in xui.PAGES or mode==xui.NAMES[3]:
         st.session_state.exports.pop(mode,None)
     if mode==workbench.NAME:workbench.page(st.session_state.epoch)
+    elif mode==bench_ui.NAME:bench_ui.page(st.session_state.epoch)
     elif mode==MODES[0]:home()
     elif mode==MODES[1]:morphology_page()
     elif mode in (MODES[2],xui.NAMES[4],xui.NAMES[12],xui.research.CAMERA,xui.research.HANDOFF,xui.camera.NAME):
@@ -660,6 +663,8 @@ try:
         st.write('Internal test: 454 cells / 5 held-out participants from one previously used dataset. Final refined participant-macro Dice 0.94571; IoU 0.90175. Public algorithmic references, not manual ground truth. Blinded audit: 43 GOOD, 6 MINOR_ERROR, 1 MAJOR_ERROR (49/50 acceptable). QC missed the major error; every mask requires human approval. Internal evidence remains MIXED.')
         st.subheader('Astra-M2 — externally evaluated historical reference workflow')
         st.write('No live Astra inference here. External erythroSight: 200 cases / 20 repository-identified participants; 106 masks (53% coverage), 94 abstentions. Audited masks: 49 GOOD, 1 MINOR_ERROR, 0 MAJOR_ERROR of 50. Mean reference Dice 0.949934; IoU 0.905625 among available masks. MIXED due selective coverage. Different crops/selections prevent a paired native-versus-Astra superiority claim.')
+        st.subheader('Public data checks')
+        st.write('The separate erythroSight Cellpose workflow produced 125 proposals on 200 selected crops. The 49 AI reviews concern prior Astra-M2 abstentions. These assessments cannot approve a Native mask. Motion results cover two curated labels. RT-DC checks reproduce contour geometry only.')
         st.subheader('Other modules')
         st.write('Aggregation/rheology pairing: NO_DEFENSIBLE_PAIRING. Classical descriptors, temporal trajectories, dynamics and PCA have software/synthetic evidence, not equivalent clinical validation. Dynamic morphology is not direct mechanical measurement. Supplied reference quality is the user’s responsibility.')
         st.write('LOCAL/ADVANCED ONLY: oversized recordings, historical external-API M2 and authenticated research harnesses. Bounded MP4/MOV/AVI transport is available in General and RBC. Unsupported research branches remain excluded; supplied tracks do not imply automatic cell identification. No paid or external inference API is configured.')

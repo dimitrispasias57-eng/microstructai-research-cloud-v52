@@ -1,0 +1,1796 @@
+{
+  "summary": {
+    "checked": 200,
+    "model": "sickle20230404",
+    "proposal_count": 125,
+    "status_counts": {
+      "requires human inspection": 125,
+      "centre outside proposals": 4,
+      "no instance": 71
+    },
+    "historical_abstentions": 94,
+    "proposals_for_prior_abstentions": 49,
+    "mean_dice": 0.9337804868048402,
+    "mean_iou": 0.8801211087265672,
+    "warning": "Published Cellpose-derived masks used for historical crop selection. Same-family reconstruction check only. No human approval, generalization, accuracy or model superiority claim."
+  },
+  "rows": [
+    {
+      "code": "X001",
+      "source": "230aa4f9b7b33db07faf3e6ee8d3b85fe40fcbd557b208dbc39d73b9fcdeae53",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9709364908503767,
+      "iou": 0.9435146443514645,
+      "mask": "b1fa41f69de6b5620a86dac613ccbe7c4edfefe2f74c6ca2ccadae69d17996f1"
+    },
+    {
+      "code": "X002",
+      "source": "850f465626a41a7aaae557aaa999a66b349f436fa35ffda3de65a7d8696239cb",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.880085653104925,
+      "iou": 0.7858508604206501,
+      "mask": "74811b6187aec9fc28e8c733436a8d2d8ebf43c1f119248964d7b6abce4fa564"
+    },
+    {
+      "code": "X003",
+      "source": "9ac234a50e06a264679c709559a8aeffef51dfc20ad87d06a97d6dbc0af1cb46",
+      "status": "centre outside proposals",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X004",
+      "source": "3bc5f3e075c8261af60f84cddd428fc79dd3831120369520d4a6992caee68b74",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9809725158562368,
+      "iou": 0.9626556016597511,
+      "mask": "179b78a4ede1bc56347d4ae97e26056d003e8a124da37490ab36efd19b8113f4"
+    },
+    {
+      "code": "X005",
+      "source": "1dbe73aabe7448e621f2eea0e9c7741510431f71fa74d0154d2ba3b99675530e",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.953103448275862,
+      "iou": 0.9104084321475626,
+      "mask": "8c0443e5217e082dbdf7e5b0b6c4351bacd0a0d47e2c325c043643b59df71eab",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "Oval rim follows both contrast bands and stays separate from the neighbours."
+      }
+    },
+    {
+      "code": "X006",
+      "source": "98726f719d2e6617992574a857e80569a242435c3a1ef2ace4e52ed7599aeca4",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X007",
+      "source": "1fd0929a56a26537496bee6f4b7de0e64c58a4eebd2a95bf950177d752379fb7",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X008",
+      "source": "a67756eb4e0c143eebe184b0ec62924d120867c6322d637f01bb07fff67dde7f",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9042821158690176,
+      "iou": 0.825287356321839,
+      "mask": "b815f5bbabdd4280e150e8478003661122d294810a61f1ecaa069216a7cf6ebd",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "Rounded outline follows the bright left and dark right margins through the narrow contacts."
+      }
+    },
+    {
+      "code": "X009",
+      "source": "1fa0901e7c1adf073e9250a6795f1a3f5cf146dee0d8baa60d8630247b83077f",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9739252995066948,
+      "iou": 0.9491758241758241,
+      "mask": "a86ed0cd3bfc4a866a145056666b0d38e454474d7050c03c13e0943bdc2a1df9"
+    },
+    {
+      "code": "X010",
+      "source": "1e818333298e97de6c72aeea5c68f52c7229985acedd441090970252b45056c9",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9331823329558324,
+      "iou": 0.8747346072186837,
+      "mask": "25b117c3ebe1369f47e852eea2f151367c368ec4000e60d13ca8480f1a0d7538",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The curved body is captured but the squared lower end appears to truncate a faint taper."
+      }
+    },
+    {
+      "code": "X011",
+      "source": "57665c4659f3a07df50e18c8bfb08361211ff98b53ea88cebd6dd4e6a857dbeb",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9563451776649746,
+      "iou": 0.9163424124513618,
+      "mask": "3a72bb73cb64af9fdec7dd5aea40104f305857b47c501772d3b4d41cd04c4c9d"
+    },
+    {
+      "code": "X012",
+      "source": "0968d92ed12d7323531ebb2c658bd8ac52bbc9b037dcb762955538cc06c2b44b",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9622047244094488,
+      "iou": 0.9271623672230652,
+      "mask": "b7223e74051320ebf0bd3a74d46e910c410e6ba299ebc9e0853e8235d69ed9e2"
+    },
+    {
+      "code": "X013",
+      "source": "250f476c8359b7fb7d65be5336d93ab46ce8b561aee281a8a81551301e8fd1a9",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X014",
+      "source": "c217e47a05e78d3c12a5474a7accb2a6fc9f6d3dfea49c63a863f5706c6f9a0f",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9573863636363636,
+      "iou": 0.9182561307901907,
+      "mask": "b7cb418531d13d207e26e4fa6bebc45acc81689adb717c4eaa165b4b00222203"
+    },
+    {
+      "code": "X015",
+      "source": "cd65f0439a699b6d6c7f40ef06716a3d20bc0f5efea11d6d5e77bd81ba4f3350",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X016",
+      "source": "98115f51f5d768adeefedfcf6e4844c5323c436e37d8eef921186e637e55135d",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9755142017629774,
+      "iou": 0.9521988527724665,
+      "mask": "8e2fc6923a7defef9fa943295c3c0ea7748648812a56b6362019595cbb36a814"
+    },
+    {
+      "code": "X017",
+      "source": "4ca5ac2134dca7325f6cbc7bb966ee0dfb6065ea713b8bbc60db8dcd8947bc95",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X018",
+      "source": "d663d3eb66f2f8e3be9b61453a5cf3c5417139612fd15fb28bc12df9f8538f91",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9685185185185186,
+      "iou": 0.9389587073608617,
+      "mask": "ccd0040fc4ad9beb444f0c0a64564b353b038e15b4c2b948227df09b6f7756fa"
+    },
+    {
+      "code": "X019",
+      "source": "9c82e7a55cce9ddac12502bc20ec3978ea73d89ba93ddb395a5a9ed1f8295a5f",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X020",
+      "source": "d0b7e5e84690bb2cf32b75161c0f6510953b10ee743f96bf412932b2fbd436ed",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9753424657534246,
+      "iou": 0.9518716577540107,
+      "mask": "5281eb3c1168a0a0665f7df864af5b0b91d2e69d62c93439fa4adb9ca0d39f0e"
+    },
+    {
+      "code": "X021",
+      "source": "17bfaa6ced27ec6253ec87fca6958f14a4740d533dd3cb019839ff342627bba9",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.7219101123595506,
+      "iou": 0.5648351648351648,
+      "mask": "c949824759628e3ff502c6cd718b874cd0f7e3cdb09d81c44bc08a858ab62bc1"
+    },
+    {
+      "code": "X022",
+      "source": "2947a49f5d1d9df623135e1aa67a51f7e26ec2c9289c703be878e22d5ff221a4",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X023",
+      "source": "c7d0111e2daa1fa299509f92ae1ab28d12f6257b95e62bcce8e26eaa4b5164c9",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X024",
+      "source": "b1c74f5c620ef99ca343ba15b12b32fbe8836737b10fe003a292995191038eb8",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X025",
+      "source": "5b212e902d64255b77304a2ab4507e22c1623e707320a627ff0d309bcdd7f4ba",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9551401869158879,
+      "iou": 0.9141323792486583,
+      "mask": "73b88742f2660cfb300c518acf08fcef9882e967af9a991f0b668d70ea05c9b6"
+    },
+    {
+      "code": "X026",
+      "source": "9ac41f61a81a80960369894c7d88f5e232f89e32a3613f7e37229a0213ce9725",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9534883720930233,
+      "iou": 0.9111111111111111,
+      "mask": "1174684588855cc5723e9841df33542a3c86754aa96cab506e0daf5c328329a0"
+    },
+    {
+      "code": "X027",
+      "source": "dd30e9fb8ba847f89b21f72885a82099c2bf74169ed34b0cb486d32ee08461ec",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9498181818181818,
+      "iou": 0.9044321329639889,
+      "mask": "399a14649f611c05a170429629d0b5a8daff3c7738b1df530d0f2184c7a428d8"
+    },
+    {
+      "code": "X028",
+      "source": "041927b2cb1292ef5de089275eb745a148fc061696c59304d9a185b09b7e8369",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9726618705035971,
+      "iou": 0.9467787114845938,
+      "mask": "578bdd5a2f415a7453ba5fdced670dcc72b771bfff78e1b09471c6b7068fcec4"
+    },
+    {
+      "code": "X029",
+      "source": "b700655186171e467fa0330c83f7eff6de656d37b66c70358259db203962b989",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X030",
+      "source": "d10dc23c73aa6793b701e4d1052d50ab8f4d343bf6172025fdb1b56f737ffc91",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9597069597069597,
+      "iou": 0.9225352112676056,
+      "mask": "f03d0a398a779ca2bbc51994a61cc801e3c2780078b29559ccab88903d44e6da"
+    },
+    {
+      "code": "X031",
+      "source": "c8910f7aa7d4af8a219fc71001ec57b1e8b6ab0b96a32a6539874aca27a2026e",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8770433546552949,
+      "iou": 0.7810126582278482,
+      "mask": "cd52893223338a03e68b40ae4303ee7eada2b85adc875575e2c50b62ca951ffa",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "A second dark region at lower right and a very weak upper edge make the extent ambiguous."
+      }
+    },
+    {
+      "code": "X032",
+      "source": "35907515f0c70ce66c45506780ef81d1565ed71fc56e52707f95d26620f4575c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9459459459459459,
+      "iou": 0.8974358974358975,
+      "mask": "04ea1af6894e00a834d5218bee617dcb5115537c9fce4fe82260b97f9aa5f51a"
+    },
+    {
+      "code": "X033",
+      "source": "44fdd7cb9b079e863e9a34649dcdefdb0952f3854920817a6843082753866e12",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9582059123343527,
+      "iou": 0.9197651663405088,
+      "mask": "bc3c4797c75e9c9b386466dd6bd3e2276f23b42dad06696a51fd4a0b64dc5905"
+    },
+    {
+      "code": "X034",
+      "source": "a7f99084a890507c8a20fecd500cdd2a348ddb79dd926f3803f36f27ab096144",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.7672955974842768,
+      "iou": 0.6224489795918368,
+      "mask": "cb017c3b2e5851ac9346ca239ba5a166b6dce036f27a4e9ff86fed7b424707b7",
+      "ai_review": {
+        "grade": "MAJOR_ERROR",
+        "rationale": "The inner cut runs down the body and excludes the pronounced dark lower-right arc."
+      }
+    },
+    {
+      "code": "X035",
+      "source": "609b5fb3ac75858c043e09b06d7a0613d3c01f45425f1ff94dff98f24a67c639",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9552529182879378,
+      "iou": 0.9143389199255121,
+      "mask": "77f576bb824627eb9160eae381a1e17046371cd223dd2812b5662d59335a1231"
+    },
+    {
+      "code": "X036",
+      "source": "68baf3db80ea1d4fa0e253b4ce45679b45ed43eb92505d6a0f2f767d05f33a87",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X037",
+      "source": "56a4155c2199faeab309136b63d158a9307e1ec9558c96402ff911dc3109dd62",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X038",
+      "source": "7cf0952024ad0b1daa07de60719f1e7c6fd621d017918ffb5d8082f413f1faa2",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9849564528899446,
+      "iou": 0.9703588143525741,
+      "mask": "bad6a6d230880af95d18d6e2159be6a366ce5e8c08e0e4b6eeaf268e2ddc2ae0"
+    },
+    {
+      "code": "X039",
+      "source": "49b11ec3d5e79ac73a5b6d62f4b4f24cd7d1ef736beb2396ad99d2f0cc88c4b9",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9623430962343096,
+      "iou": 0.9274193548387096,
+      "mask": "dfa1c3c44d8c4d886282be83db05ea7fbafd8e94cedc615beb64cfadf752c31b"
+    },
+    {
+      "code": "X040",
+      "source": "d1d9862269cde1732e0c44bbad90e005d1d910f45639d08666bab0b9573b4d7b",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X041",
+      "source": "707d52fc08a0ed09395ddc1d54b72d68be49c2af65da50884353fd25e428681c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9678068410462777,
+      "iou": 0.9376218323586745,
+      "mask": "960c046020622251dc96c86d7b3b9309a424a86b5901fa92e425e3efdc0f73fa"
+    },
+    {
+      "code": "X042",
+      "source": "d95865fd08f82ea2985990deeb5ab7cc22d5e15e8b428744f79597fdcd6a5020",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X043",
+      "source": "fee7e57d070f64cc8b2d93fdbd5a1b34e0e4e64146a42fe952918acbbb2198e2",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X044",
+      "source": "ed70a7b22d225291ca646c43ee4da40caf3ad861e3c951f96c6b3b10be62b3a9",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X045",
+      "source": "f9f907997d37b74991bb1ae407259efe7128dfd6d206334b2dd98e804d3746cd",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X046",
+      "source": "0e6932a3ff6771820adce3cceb87d7884872a54b5441e4dbd7ef52150389406e",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9595484477892756,
+      "iou": 0.9222423146473779,
+      "mask": "a62b8ea2cab40c7fc6a52dad46ba79c3d67da96151f40895a314cc93efbf2d36"
+    },
+    {
+      "code": "X047",
+      "source": "a7fa67f0191cc0d3d65082f5fcdb0f33a040104fbb43e01364b2104d8abf18a5",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X048",
+      "source": "a8b2ae4f7082f7d7735dceb2e369860d0ae7bb9d84a89063ea3c87861d845045",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9555774925962488,
+      "iou": 0.9149338374291115,
+      "mask": "9c16f549c88fb79bfa7ecdb354b55a19db90bdbaa4f14c64eea76b7e6e99d1aa"
+    },
+    {
+      "code": "X049",
+      "source": "3a33c30e51a1bca2887a5951070a1ae496dca1b6e7ffea1d59da9d20aed53510",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9600725952813067,
+      "iou": 0.9232111692844677,
+      "mask": "378d564f7328c9eafc85b76db86dfe751e0eab674fc23ebdd5c3c392ffe35fb2",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The outline follows the bend and encloses both opposing bands without a visible neighbour."
+      }
+    },
+    {
+      "code": "X050",
+      "source": "990d02bd79c40ca15b63ff2b6f8cf727ff93e31a14e360553769c18465f51805",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X051",
+      "source": "2e03e497810484a4f6efaa502ce6e2377ec63d9fb689de0869f811e8721bdd26",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X052",
+      "source": "3a29bdc82e96b697c9de14b8541a765122b26671673e286e8b85d0dc54418cca",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9423791821561338,
+      "iou": 0.8910369068541301,
+      "mask": "a960e13e4dbc121485c01fa9da5237cf3ebf3bae2a6fb509a2eaee7be0bf6722",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The oval is enclosed with a distinct separation from the lower-right cell."
+      }
+    },
+    {
+      "code": "X053",
+      "source": "b5ca68148ac6504e5094bcd075eeefdb841e39888890b8fe14df53ef6735e91b",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X054",
+      "source": "0665bc99eb5b6b57bcf7866294bf918494a6afd299dd22de45aa1a046509226e",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.960730593607306,
+      "iou": 0.9244288224956063,
+      "mask": "fbb4ec3b141757c98f02c166c42d81c5d84eb0ae5066e0134c2845071d7ecd1a"
+    },
+    {
+      "code": "X055",
+      "source": "1b612eff50fcba63a5de5cbebc8f15f1b94a55629efd0df6cdf0161c51b03967",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9246753246753247,
+      "iou": 0.8599033816425121,
+      "mask": "8c56e68a0ee8fe3767ecba8b83f6f4b93466bf05b599e434bf479e2a330b0a05",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "Low contrast obscures both poles and the indented left edge near the adjacent cell."
+      }
+    },
+    {
+      "code": "X056",
+      "source": "3390ee50b4f68ec4d02c7bb68e365ce43129ea30a4b18d91a62779360f1d8f5c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.8047690014903129,
+      "iou": 0.6733167082294265,
+      "mask": "bbaa54653601c7626d902c2d18277a9b44ec782e83431e19b2cfad8c10af3fd9"
+    },
+    {
+      "code": "X057",
+      "source": "b7a7c5edc5d8fb161d64f41e854ea91c6925e22a41d280c81745b83d31447c96",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9188660801564027,
+      "iou": 0.8499095840867993,
+      "mask": "58629d77f2f34797d435faa43b5bfdee8288094679a5465ade272a26fdf11790",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The two raised ends and central dip are followed without crossing the upper-right contact."
+      }
+    },
+    {
+      "code": "X058",
+      "source": "9ca430dd7ee682d01fe84f218bcfd92b86cd31eeca758700c2bfdecd0e94b7ff",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9194865810968494,
+      "iou": 0.8509719222462203,
+      "mask": "6be660a762a145f2b832cd118584759fd86d9fdc0992af23bb18b7d1ed3d668e",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The upper contour cuts through weak contrast between several projections. The true top edge is unclear."
+      }
+    },
+    {
+      "code": "X059",
+      "source": "c7013475442f50d5c3dc01657c175a5893e083d9dd59ba9c9275ee19aa1c7ea3",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X060",
+      "source": "cc00c3f824d9b4c5ee52d436b6b76e6c7df12b439dab8d48dba88fb006b1f021",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9354275741710296,
+      "iou": 0.8786885245901639,
+      "mask": "6ba39c648857673fee708f692411c15ac8ef7043982755bbf227e5171d012fe9",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The concave inner edge is preserved and the dark outer rim ends within the outline."
+      }
+    },
+    {
+      "code": "X061",
+      "source": "cf2640831730d2b1728a2e390fd9511e2143ca705a2be5ec66f6f5e25e8e516d",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X062",
+      "source": "73865a62f84e235c97fc7487faee0251b507574580daa0f41ce4545df98de56c",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X063",
+      "source": "fc71fbd88ba740d3a0b787a2b4d15777235b0888da3e148bef8713f4ddc9c6c6",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X064",
+      "source": "8c440b0a41ba9c0b2a0e7d6f3132be2b64d61362253a5aa1f1d8fa1de13a1b61",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X065",
+      "source": "ad373baf5d15656edf4d78daea70e8b3cf71c9d0b1d6187074c14e5e86edc481",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X066",
+      "source": "f20d9d6f7877b2f6d621ddccce05fa9b80379da96ab949679ace4f9ca2cc899c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9829984544049459,
+      "iou": 0.9665653495440729,
+      "mask": "1402a5d5098665cb111f041f2bbcdb9d218825d23f0ce43a2b85206baae1173b"
+    },
+    {
+      "code": "X067",
+      "source": "3d2b2c1c06a814fe52034063a2ff7e3e32b97764a813493b4e797faae838c34a",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X068",
+      "source": "72372401be522f501e9f1a2dc1cd83612291b8512349ee3c82b6c563525c25ed",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9580487804878048,
+      "iou": 0.9194756554307116,
+      "mask": "0ee54f82c037598a3da48a1e6e032eac95c10cf077c15b098cbdaf877b1aa43c"
+    },
+    {
+      "code": "X069",
+      "source": "662783edc431f305ebf16545f4ac55399481084aee630594f19e716b4277e50d",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8972125435540069,
+      "iou": 0.8135860979462876,
+      "mask": "581a9408c786f0c3d5e0a0e7a266824cfd3598fc1365a3db9608146499aa2e78",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The small right tip appears shortened near the neighbour. The main V shape is retained."
+      }
+    },
+    {
+      "code": "X070",
+      "source": "fe3fa3a2147b5c122293065e867f070f515bedbcff6eb2eb948d17bead512da7",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9420849420849421,
+      "iou": 0.8905109489051095,
+      "mask": "6ae91ff78659742a7ab591a4751f41ef498f5ddf5f57ad12d85a0da9c542a905",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The straight lower-left span bridges a small visible indentation between the lower tips."
+      }
+    },
+    {
+      "code": "X071",
+      "source": "6ed1b038126cb64a91254d0249eccaaadbbab4c438d3018af6ad76dcd1ba8d52",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X072",
+      "source": "6389f2cf8dc840f33372899d19a405c818038f096525cbb16e2ee103febd4341",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X073",
+      "source": "0f5d42dc9787fddfe9d8ebf0b6cffae26e2ed31f567f262b1424bfaed5db5b89",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X074",
+      "source": "ac0ce870662be60af879abeb6f4c131d20e7a27962de0f08cc71286f8eddc24e",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X075",
+      "source": "ae6dc42bc4319fae2d2b79429bc8ca8a179884df278a2459c854f9b3fd31a133",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X076",
+      "source": "a007b6e24bc36781b7df9601db8878a411243e6c16ce69146599071dd3ebeebb",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9630793401413983,
+      "iou": 0.9287878787878788,
+      "mask": "6a9fae2f8fe8923e3be9599983eb9ffa1390ea3ba849d72a662a3e6ea6e8fe2c"
+    },
+    {
+      "code": "X077",
+      "source": "ba0b8b9379bac6ffe51dd190fba5912f3d447f2007a55348b32f6ca6cb74e999",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X078",
+      "source": "340a4f39e6250f6ae047cf9140f2c618c172490688dad6d854317e9f134406cd",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9540059347181009,
+      "iou": 0.9120567375886525,
+      "mask": "0e0a4f6b380d9ad7a1c9264a00dc3da5eb49eb9440b17196cfa37a6f7af4259b"
+    },
+    {
+      "code": "X079",
+      "source": "e06458bb9f10e3a6c75efb853e7e5eb1b28ade9c5aeb63b8f5ac501dde6aa302",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X080",
+      "source": "50f9e6f3824554efd960b81f279d6b8c06952902030adac6d8d558c09111fa33",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9542857142857143,
+      "iou": 0.912568306010929,
+      "mask": "c48d76f4623ed32f1dd0e93313b87319efe108183264baf04897c36f2a86d90f"
+    },
+    {
+      "code": "X081",
+      "source": "59f12fb5235b75686c85a67e299f23fa573311bd93e70875059b5166885b565b",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.96,
+      "iou": 0.9230769230769231,
+      "mask": "c1d69c764a50b76491e1af00479e1938d18eaf4846e1b2232e3bcf81f4b3c628"
+    },
+    {
+      "code": "X082",
+      "source": "96e5c032e365cbee2a1c9df509c2207fb721988d2eefb23d7fb3439ec86d09a7",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X083",
+      "source": "ce64295a0b1fc4d3d84a7d23be356c750504578b4be7d544602fa78f9f3fe2fa",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X084",
+      "source": "316fa6eede0719b1f98122aab67150f5bd2eccc97488610dc2e1885c5974abf0",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X085",
+      "source": "9e8c75bea0be63074de4511eac5b02dc94bda71961a19f98f7b6ce4d0a1e4a4b",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.8731707317073171,
+      "iou": 0.7748917748917749,
+      "mask": "6091bb58105a64f41cda0a418a918f7fc4b85e151a4556ba334c871564a72547"
+    },
+    {
+      "code": "X086",
+      "source": "33727a84f8c947b29f55243edc7a10d95ea8bd1e2aa3cbabe9f268b3e7605650",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X087",
+      "source": "fc4d8bb31fd97bdea061563ba59c4f76d0c87253c773017a8709f407a8c190c4",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X088",
+      "source": "452859e5163eb728d030ac880820f595cf3f5338d2669566f2033b2e61996cff",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9799691833590138,
+      "iou": 0.9607250755287009,
+      "mask": "df2358dceb26c1aaa3dff4e2286f5c4040525b510ebd4c672e354baad229a269"
+    },
+    {
+      "code": "X089",
+      "source": "67e7eed76786eb0bc3a5f3e30dc77eab9acb6bde7cd67d50ca9e9c1c92e22b81",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X090",
+      "source": "59785ddf52b45e514f0e978a6720f8bc9f452e2f1672f76c3a45c67d8c636a3c",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9613621480026195,
+      "iou": 0.9255989911727617,
+      "mask": "4e8236919bb4695a928019819a0fa728387bf07ee119a701cd7251e9ce203047",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The central disc is outlined separately from the tightly spaced surrounding rims."
+      }
+    },
+    {
+      "code": "X091",
+      "source": "05d481797a1dcad0c21d824bd645659483ef36c0672bb6842e392a8bd9c905b9",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.7555066079295154,
+      "iou": 0.6070796460176991,
+      "mask": "7c64b1fcb91c5e2767e9ffc55ab9958af9a57ea4c118598ef144cffc4e9911c2",
+      "ai_review": {
+        "grade": "MAJOR_ERROR",
+        "rationale": "A narrow slit cuts into the bright lower lobe and the upper end extends into a crowded junction. Likely mixed regions."
+      }
+    },
+    {
+      "code": "X092",
+      "source": "cd151db46a4ff0fb05ac53a11abf3c5db43699ec28d3d0b52f1088d8cfe29ca0",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X093",
+      "source": "81ec0a24aa93d96fc438ac63f1afa41382c3ded89e66cf86dbe5e0dfa419045c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9730700179533214,
+      "iou": 0.9475524475524476,
+      "mask": "e60cc0ca43aa84cf773204658d07a72ee4faea22e5635ca0e9760fe2747d182c"
+    },
+    {
+      "code": "X094",
+      "source": "1f1db3365b7c03c93ab7a93c647c8c308ca937fc2d37484d88f1816fbcec40f4",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X095",
+      "source": "4a8255c36519296faf65df9284f5aac411ce4c99797a629d4c959ac20984d11b",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9401015228426396,
+      "iou": 0.8869731800766284,
+      "mask": "3a89f4dc1d486df09049f9b6aede41b2e025077fe3ee88bd8d4544750ba091cb"
+    },
+    {
+      "code": "X096",
+      "source": "cb405d7d1f88e159f95b1e105f4dbcd3925855cec4a09ae73e4db1b194e59ecf",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9574780058651027,
+      "iou": 0.9184247538677919,
+      "mask": "91f8a509125e900ea2674c7bc8aa8c5d2eee6a067e9b5c512fc90a2c0b40dfd2"
+    },
+    {
+      "code": "X097",
+      "source": "b86c31c73b63a8c587ea2ba6796d39fced3bf70bec7cf1aba2128a14cc3e9052",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8310249307479224,
+      "iou": 0.7109004739336493,
+      "mask": "88c93b82116137e764998bd33da293f2acb134ddb96628d4045beb47b99deaf6",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The lower-right dark streak runs into an adjacent structure and the true termination is indistinct."
+      }
+    },
+    {
+      "code": "X098",
+      "source": "de0dc887de948012f5d4d6d03338118b85df309ec9ed503f733a6af881b1bf27",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8343666961913198,
+      "iou": 0.71580547112462,
+      "mask": "0481c1fe94d72235dfee994aac85f48a2483425c1dcaab8a3fae6382283b65ea",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The contour captures the main bend but cuts inside the small bright left tip."
+      }
+    },
+    {
+      "code": "X099",
+      "source": "350476b6505317757048e7a2b7d30fef0d6f650cad0750de5886fb78ebe310a4",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X100",
+      "source": "c6db1ebdfd806dccbaee311cba1b38b92de073aa90b8c58f903f34344943376d",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9816272965879265,
+      "iou": 0.9639175257731959,
+      "mask": "2cb37b872932cbcae579f4a4caee332ca889e4ea46bdc6feb3f123fa904bf0ef",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The rounded boundary tracks both side rims and separates from the upper contacts."
+      }
+    },
+    {
+      "code": "X101",
+      "source": "69add2ebe637ce39c08f60936a85b49883e15b5afe8ca75d2eda5d6a9ae8ee67",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X102",
+      "source": "678cc9713992139e0e09bef76d7e6fa5e2e86d884e5ca5f28d36c22d1265ad2a",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9007263922518159,
+      "iou": 0.8193832599118943,
+      "mask": "b35b8b8dc07b73387b734c99a9ba900ee9974ba2e84a3892ac2d80376e806af9"
+    },
+    {
+      "code": "X103",
+      "source": "89d66da19ac5cb0ffd50bc0366b6314a61b577b986cb2f4f714ee49e5b9c8239",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9496248660235799,
+      "iou": 0.9040816326530612,
+      "mask": "c2fba3646aca5e2ec7c2a82ea86e3b358ab2762297d55e9f6f2da1c9bdc51ad7"
+    },
+    {
+      "code": "X104",
+      "source": "8a1f074efd1d0cee1425f94bd1184b1e7a762f63821971bc5cadbfdf3aa8b9fe",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9228418640183346,
+      "iou": 0.8567375886524823,
+      "mask": "ec332a430514762603192218665ab9ffc61d2bddb6e0738b4fec8bcf6c4929cd"
+    },
+    {
+      "code": "X105",
+      "source": "5f52b1030dfe72507d4bcb900f6794a169a6469c9c7cdeed34c5bc0445eb174e",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X106",
+      "source": "ac03aa48b5646615d1a8cc863dbc11f5ac78ec65d03954bef1e7a172d859c56b",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9193205944798302,
+      "iou": 0.8506876227897839,
+      "mask": "1e1aa324478d6ccf1a8905ea82760d97e2e0a9a57e4b867de72ad8c0c014cf56"
+    },
+    {
+      "code": "X107",
+      "source": "c9e12deca0f68dd807c55617d215e4744fe8598c9417559e399a313acb53fb39",
+      "status": "centre outside proposals",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X108",
+      "source": "590f693c770b451b1cc97546b7605dc2fcd4ca392655af40a1def921608014d6",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9649890590809628,
+      "iou": 0.9323467230443975,
+      "mask": "07b2501ac1bde716f3d28c9ed1d56315a490389fbacdb45000bc7bca4207a7ad"
+    },
+    {
+      "code": "X109",
+      "source": "82ccd61828905dd0e9101d609fd6890f0e328bb7cd775aa2cc48a075ea6012d1",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9575200918484501,
+      "iou": 0.9185022026431718,
+      "mask": "61440396ebe075ac8fdd8dcd1f4e206c46afb2e12d02cf385063b3ed892a1f93"
+    },
+    {
+      "code": "X110",
+      "source": "55f27be46b6d1c8f01c58ab8f108518aad64f3088129085ea0a965e03aea7d3f",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X111",
+      "source": "943529e03601b26fb4982f27f2134e75adb9f66528df3bf6df1ce00052397d15",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9510204081632653,
+      "iou": 0.9066147859922179,
+      "mask": "88a2f8498a8844b72950efb012cc8b7028c607080a189158784354e33c7d2868"
+    },
+    {
+      "code": "X112",
+      "source": "3fce03c0583f010bbe76781c93d63a8bfadb4be250099f8c2a63b0ee68764a7c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9824561403508771,
+      "iou": 0.9655172413793104,
+      "mask": "c0d7188f081d031a630a52839b456ff16f2bc06b52beb076c9ceff452b8c2477"
+    },
+    {
+      "code": "X113",
+      "source": "fd2e06bf5e47b619618e5e154167afe80e31a24af0c80a5c92f581ae256451f1",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9061302681992337,
+      "iou": 0.8283712784588442,
+      "mask": "f12bc2dbf58b38675e9a15d93b3d0e0d4c25b14738f1c19dabd539edd7f8043c",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The broad oval spans both bands with clear separation at the right and above."
+      }
+    },
+    {
+      "code": "X114",
+      "source": "3ce661839d358061cbf46dc228ffffc93f7d3d820deaec1feb01fbd47853b5df",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9276073619631902,
+      "iou": 0.8649885583524027,
+      "mask": "8360a51a180f9c08cddf0715c6ce29f75f4b1e695dbf618eff8aece698bd8f60",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The upper edge flattens the fork and clips a short bright projection at upper left."
+      }
+    },
+    {
+      "code": "X115",
+      "source": "ac792d6514b8b180a8e678787deac14dc01ea5b595e6db2821d3e15a1a18c38d",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9860541427399507,
+      "iou": 0.9724919093851133,
+      "mask": "703c4d44f962f67bcc4cce7c89b97e54129fa2c3d474de6a1843be907d6b3c22"
+    },
+    {
+      "code": "X116",
+      "source": "4085b7eca4f2bd0a685cfacf21410b4e6543b6358e22693ca869fcf73b029c51",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9659958362248439,
+      "iou": 0.934228187919463,
+      "mask": "15ead9f9b186a46fb3a3e396db560dd81dd37eed86bf03c6a762ef7b98acebad"
+    },
+    {
+      "code": "X117",
+      "source": "090b44317569bbeb45bf2f31a7aa70ffbf20e66b3690ac1a792fb15cabb5bee6",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X118",
+      "source": "dd6b1100ca0f9a273b8231b8d5b7e762bd7031e964889088f70225dc49618163",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X119",
+      "source": "95a8455c9dae4739827cc572a3c1967ff35c69ddd55ca2f0611a98646ea31815",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X120",
+      "source": "1bb7f2d909d703c60b8726fd480d4b68bc20090208d811c68a5c8cfcfc4711ed",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8533007334963325,
+      "iou": 0.744136460554371,
+      "mask": "5c7bc5a8a67dc9d2a1844d93b250609f895cb21fa2af9ec39957f41df0e22862",
+      "ai_review": {
+        "grade": "MAJOR_ERROR",
+        "rationale": "A deep central notch crosses an otherwise continuous thin band and the long right tail is omitted."
+      }
+    },
+    {
+      "code": "X121",
+      "source": "0375956f4f0dea390a99e0c1d6321257a73e0e345d6980acf8c2ac33e1279fd0",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9619771863117871,
+      "iou": 0.9267399267399268,
+      "mask": "5c5a6f866c98577962a2b4fcdce5d34d3b396135517de270189e0108379ba1a0"
+    },
+    {
+      "code": "X122",
+      "source": "88113b69b1bca03c826ecc1925d4e0b891731e655403f8c1633c8c5e2442461b",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X123",
+      "source": "ca54cc275ff5a01300622d12e6faf28173c7b7eb0e12a348e61539f436a29401",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.7972789115646258,
+      "iou": 0.6628959276018099,
+      "mask": "7ce5c793ab3e4ab519e885b34c2d5cc18f47e24961d83565cc9e5cec85959212",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The dark band continues at the upper and lower contacts. The endpoints cannot be separated confidently."
+      }
+    },
+    {
+      "code": "X124",
+      "source": "9a96341076e431e6d8b88f6215a128ea6f2e5749ab559df5f96a67f574363878",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9679947746570868,
+      "iou": 0.9379746835443038,
+      "mask": "f92336de40e47b9046447f7f9299f650c18f69fcab48fd24334096385e1ce84e",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The outline follows the C shape including the inward bend at right and both blunt ends."
+      }
+    },
+    {
+      "code": "X125",
+      "source": "61ceeea1a1b9ad866458c4aaac8717b396889a97fbb41cce92001f4b1debeafb",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X126",
+      "source": "642144f337feebea0811f08e791d16448495da62c4d254c9f39adcd274d4ce98",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.8730350665054414,
+      "iou": 0.7746781115879828,
+      "mask": "64b79171f9683875701f822da738fe669dd0faa5344c02bdaf96be6da6dc2116"
+    },
+    {
+      "code": "X127",
+      "source": "4702d12f7c4b14129799e9685b363a9812b420060664d6d098d47c7b12bd6881",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9444933920704845,
+      "iou": 0.8948247078464107,
+      "mask": "ab5400c12e1f1ad0bb740d533b521d5535b01ff38a47f5509fc7f1d72d20d62c"
+    },
+    {
+      "code": "X128",
+      "source": "aa90621f9322aee6dd676c7365fef6357a0945b91b9a914e7af7d834a546c8c9",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.977491961414791,
+      "iou": 0.9559748427672956,
+      "mask": "b56174555be686ac7e191b1ff78a12d85ffad849b01e7d3819e178dfec4e8a35"
+    },
+    {
+      "code": "X129",
+      "source": "9ca28f6cec5ca7044b2d91f3768c9c0af4da63ea9cd1ac2ffe4cb8d1264d6eb4",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X130",
+      "source": "a76328930d51653d210792b08eba02d88fef353cf1fa749837c4a60a58a18adf",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9633507853403142,
+      "iou": 0.9292929292929293,
+      "mask": "83c46113bec364152c0b4ebbe2c97cb2b36f34f2869996b3c1b83ba5f35508a2"
+    },
+    {
+      "code": "X131",
+      "source": "25b04035d5dc9426e1bfa30a25df249707d3b5a5aae88cc6f50521e8aff9c9d5",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9645933014354067,
+      "iou": 0.9316081330868762,
+      "mask": "4c8e938a1be02cd7596f7521f51ee9375135f67348aae40b96bcbfcf6d89506d"
+    },
+    {
+      "code": "X132",
+      "source": "29948ea027b575d6d3f287999624ff3d44e4aff12fbbd5e5df2257108721eaf5",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8486439195100612,
+      "iou": 0.7370820668693009,
+      "mask": "6903f2ae1566a1b087727690705b05c48d8a89c0ef7631f49528b17a43398963",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The left projection merges with a diagonal shadow and the lower notch has no clear counterpart."
+      }
+    },
+    {
+      "code": "X133",
+      "source": "87d2bf50de66def6009d6d8f52af12a3a549df4e28a292e3a184602d47da554c",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9892650701899257,
+      "iou": 0.9787581699346405,
+      "mask": "392e64e6c19c3d762193d34de69d562daa4370e9edb6cb124e052eebf91766b0",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The inner arc and broad lower curve enclose a single bent body."
+      }
+    },
+    {
+      "code": "X134",
+      "source": "f960630ab0e30b9b9bf4b80255d13cf70a1da5c9db427ed9f958b0f215ec6a56",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9555273189326556,
+      "iou": 0.9148418491484185,
+      "mask": "144f66ea13775ada0dd7ee7fc7058f1f9a25d035e09632252f3467957c12f27e",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The bright left rim and dark right rim are enclosed separately from the cell below left."
+      }
+    },
+    {
+      "code": "X135",
+      "source": "cc9485660bac7c6d0d739ef78a83cb4bc2ed6382e0abb1d250b057adc2d0f4b2",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9489981785063752,
+      "iou": 0.902946273830156,
+      "mask": "79afc1b7e07a3cf664a64b6995f571b73a71a5842ea96e24f0822ec343011e97"
+    },
+    {
+      "code": "X136",
+      "source": "ef30f913217cb20ab62f4cac0d769d6267ca55b0e3929164368d40e748bfbd9e",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X137",
+      "source": "bf3917248775920875ea599a59dbe0ceea7a99c122e58d03b84f826e4d6491eb",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9439171699741156,
+      "iou": 0.8937908496732027,
+      "mask": "60ddd52e54246264846cdf62092d6cd916fc368b0af15b71aa5fd01c778cc100"
+    },
+    {
+      "code": "X138",
+      "source": "fdd775b9a68617b7a807efbf1956c940dbc4d69a174407d5fa4988ce9f4dcd8f",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9179389312977099,
+      "iou": 0.8483245149911817,
+      "mask": "2ccb1814b6a745933b3a8f6062178d64468a523aca6c47c45088d6fb580b06bf",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The vertical step at the upper inner bend squares off a softer curved transition."
+      }
+    },
+    {
+      "code": "X139",
+      "source": "5c7b2aa624647c81aaa31d9e065b943c35ff996e6038347db8908bf322294e9e",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X140",
+      "source": "74057847d6c89c82528f853aeacfc3e06b3dfe3b098651215b15c42a321bc3d6",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X141",
+      "source": "f9964391160dd214f98b7f058abdd4f2be78d8a5b2b86ea0b92345d42ef7cdba",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9701492537313433,
+      "iou": 0.9420289855072463,
+      "mask": "30f8ff26634b128247b48a8f483bb3602119d81449a88c4bca4a9b3e73ba3e7a"
+    },
+    {
+      "code": "X142",
+      "source": "32518cddcb0271ae847348e94573fe3be2ff8e6e41e4d84356cae1822d38c310",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9886363636363636,
+      "iou": 0.9775280898876404,
+      "mask": "532ced99bc861f368cb131487de9c86665e16a894d0dfb25718920a3fff80447"
+    },
+    {
+      "code": "X143",
+      "source": "80dc2f9cd96a0b0f3b8322be70895b82db5896477bb917a283c60d709c227523",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X144",
+      "source": "73f7bb4d1cfa5b0b617af2618435c6f906b41e2d4269c6e1658510f1c0df600f",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9684418145956607,
+      "iou": 0.9388145315487572,
+      "mask": "79eb7af70f1645ad67dba2475ed2e53c34357138fe3dccc83d7b1a18b39e5d4a",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "Very low contrast at the left end and two dark spots at the right make the endpoints unclear."
+      }
+    },
+    {
+      "code": "X145",
+      "source": "ffd6066096ec79fa3f64c74326e5b43e718f373bc645bc9d9feee94cd499837c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9247524752475248,
+      "iou": 0.860036832412523,
+      "mask": "6fcd0a1c4b74ad6cf1f0b500ce716d6977176075174502aa9d07aedc7cbd189a"
+    },
+    {
+      "code": "X146",
+      "source": "735fa763ce2bea9b09c88fc37f584db62ee02ab04b1aeee02bf428ca4744876f",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9309021113243762,
+      "iou": 0.8707360861759426,
+      "mask": "637431e2b9c926b9bcbe915a0001d4144a9d0b14ca28e6aa6c7f1ff4e1e0cf5c"
+    },
+    {
+      "code": "X147",
+      "source": "500be923a26cdb55f9ed199108e93752ac6dc6689dff46977f9f91de7fba6512",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X148",
+      "source": "030cf47adf2d6749ee91c44c0c9955a51da76d174700af18144d8e459deb4415",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X149",
+      "source": "dad6d990eedd7e5c8e1c8e71b17fca2fd2973e03643f73e9f03a1f7a970558a6",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9458689458689459,
+      "iou": 0.8972972972972973,
+      "mask": "09dd73bb246263f49a40e7cd2d2fff13835e2583b547cd01fa5d682cc80f5a1f"
+    },
+    {
+      "code": "X150",
+      "source": "c0131704bdbb3832c4e4a8925a750502361afdc3c0210a6d23f2f719e5994a8c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.963162623539982,
+      "iou": 0.92894280762565,
+      "mask": "d1613558e1c0287433d2ca3053493257e5c27f1fe78a1077bb304ba18ae21e07"
+    },
+    {
+      "code": "X151",
+      "source": "011ba8da1f65179d0be3df0721af82a2a5c90fa8ff2f06002754546b26326020",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9011553273427471,
+      "iou": 0.8200934579439252,
+      "mask": "d91ae2067affbff1bd40660b33dba876fbe112fbc224cbc8ce4996c33e10ed38",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The narrow curved band is enclosed to its lower tip with the upper contact separated."
+      }
+    },
+    {
+      "code": "X152",
+      "source": "213a6c647cb774f0415a646fda41080f26642722a970b37dd3ddc8cd50974a10",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9819004524886877,
+      "iou": 0.9644444444444444,
+      "mask": "d9e9bc4399fd39823691aa8de7d9f1b16587f7db8c633aea170cb2e2174e020d",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The outer ring is followed around the upper-right contact and along the lower margin."
+      }
+    },
+    {
+      "code": "X153",
+      "source": "bacbe957e6bcf24387aa160910aa10ef51c1a6d037c9fab0ff30d103f9cc59c0",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X154",
+      "source": "269684f89066cd24fd261afee0d7f38e8bc1e5f9dadea159b535a2ed268afbce",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9657198824681684,
+      "iou": 0.9337121212121212,
+      "mask": "a603053bee5fa0b5fd14211ef279f72d768fc3854d6d03fb2f5c17fc40a47051"
+    },
+    {
+      "code": "X155",
+      "source": "68170fd63e43e3f61cb894a9a0ead350fb5639ee425d86eed45f3c7cc96a6ca5",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8933474128827877,
+      "iou": 0.8072519083969466,
+      "mask": "37d0ae7da5b48cb9eaf0c27c7a845a2089c817cf1952df9d8b3a1b6e3d17fd33",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "A faint parallel contour extends farther to the right. It is unclear which arc defines the cell."
+      }
+    },
+    {
+      "code": "X156",
+      "source": "29adad607798e17a3f2061365c45a2f8269d6c73203fcc689048b988feadfd0d",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9753954305799648,
+      "iou": 0.9519725557461407,
+      "mask": "4c640e68f50933804312dd9a02a280b015243c0fad9b364add0039eeb7599756",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The oblique body follows the bright upper ridge and dim lower edge with both ends enclosed."
+      }
+    },
+    {
+      "code": "X157",
+      "source": "05c6ce33f0093e926045f686a9441f31062ac663e1567088230cfbeedb9eb5fa",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9726495726495726,
+      "iou": 0.9467554076539102,
+      "mask": "b9490ea40ccf1eb63a133cffc1c01c8de2c4940fb166f1684a587e5ecd575b61"
+    },
+    {
+      "code": "X158",
+      "source": "a22bdb3137a212d42f4ee54f0110b92c8b338d12d8c54c174bed042c88e912e6",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9124668435013262,
+      "iou": 0.8390243902439024,
+      "mask": "1925ac2045b7864ecba0ed290c6bf0a137841b47127a6ad4dec3dc5b45af461a",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The mask selects a narrow high-contrast stripe beside a broad dark region. Overlap obscures the left boundary."
+      }
+    },
+    {
+      "code": "X159",
+      "source": "5e9405e4fc488fb9887cb5d0af13d73b4d1d7e66bddab3b94a30ea0993ace5f1",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9530054644808743,
+      "iou": 0.9102296450939458,
+      "mask": "2f5f19c75d0e2e5582797b19f0d57ba61976cf6d4818cc12e1f3a1c83230923c"
+    },
+    {
+      "code": "X160",
+      "source": "9f7e415fe58479cd9dab52a8c118a225bae0d43589e1e2dee3ff593a3c4552dc",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X161",
+      "source": "705c81c479cb8400805a7ac8547a795c2d47c910c5291f846d0ba7cee588565e",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9378925331472435,
+      "iou": 0.8830486202365309,
+      "mask": "f82cfb8b483eaa5fbc788008f73103dd9c3a6dfdfb5811d98ffd22df02019ea6"
+    },
+    {
+      "code": "X162",
+      "source": "06df94830ee99a498969bb4ab8a9473fec5298131cf4e7eaaa11522c9c61d0c5",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.7687074829931972,
+      "iou": 0.6243093922651933,
+      "mask": "b860b44172a29fd77b2815ef9cca086354979b9a37f32cd7f2ee15aabde54c9f"
+    },
+    {
+      "code": "X163",
+      "source": "1d71aee436076199a22016d48fa11e02d9b2fa0e8a77ac625ece4a4fd381bb2f",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X164",
+      "source": "3d3748c4bf370e047fa8c019baf91bca5d9da497f71615b376744a76cd9e2cbd",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9634748272458046,
+      "iou": 0.9295238095238095,
+      "mask": "1def83b1e7c67468af0495b9007a63994530b1d2a44ddebf7d0d449d256ccc1b"
+    },
+    {
+      "code": "X165",
+      "source": "7266f8290cd30ef8439385a5d57df3fbed23af8c5cab5d70ab24a3084099cd76",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.872651356993737,
+      "iou": 0.774074074074074,
+      "mask": "4d4ac67e5b06ca9b4fb3205f229f7b8e393ec60e5afdbf4e9c2a7ba26465f6c3",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The lower bright edge is slightly clipped as the contour approaches the tip."
+      }
+    },
+    {
+      "code": "X166",
+      "source": "f78c42d1951d290eb71a3c0d669275b30e97f3f109119dbd638cbf019920d40a",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8808664259927798,
+      "iou": 0.7870967741935484,
+      "mask": "af8dda1b91f12c95dafdfe7faad3bda8fb3395cba4fefde78b53c0034fed9843",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The mask bridges two bands at the left and their continuity cannot be judged from this crop."
+      }
+    },
+    {
+      "code": "X167",
+      "source": "8987936d247b562bb73887579ab2917a13494564e887e9392e4803f069d0d69a",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9664570230607966,
+      "iou": 0.9350912778904665,
+      "mask": "f4089d67511235294170b14281c58989e3a33b58fb622bc7b19e86acc66f4d79"
+    },
+    {
+      "code": "X168",
+      "source": "3951da871414ecdbd383a43f17a3b04569ebdd85d51f1e15ee31c16e26890a22",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9677819083023544,
+      "iou": 0.9375750300120048,
+      "mask": "4dd1f79e685c294e302a31b9d9630a6db95c77d760e4b1eafc247b23dd4af182",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The central disc is enclosed without extending into the dark neighbour on the left."
+      }
+    },
+    {
+      "code": "X169",
+      "source": "e1ae25295636585e46031c75da346f2111e15f0dcc94cf84a7028d0eca28b304",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X170",
+      "source": "bc336fdb7ebb34b8501aa7da2709ac927910f4c8820afffbded11b7160ec131f",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9721627408993576,
+      "iou": 0.9458333333333333,
+      "mask": "008d247c4e7494058fcb86cede3eb7142cf704c9269ad2349b739fb6ec7cfc71"
+    },
+    {
+      "code": "X171",
+      "source": "746104c7862bff8ee1f8f4ac0b7385a9ad16d060cd9ebea6f9ce9bceef55ba6d",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.7892030848329049,
+      "iou": 0.6518046709129511,
+      "mask": "f2f4bf2c9f369f20834f9148d2b7abd71e1e6e15719d0baf9397bd5151ce5927",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The lower-right edge cuts inside the dark arc and the left taper ends early."
+      }
+    },
+    {
+      "code": "X172",
+      "source": "105e96a74c37fbb1a25b2b80cf6a3e2f33bff2fa43f95150ec494d58208dc9b5",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8849372384937239,
+      "iou": 0.7936210131332082,
+      "mask": "149511448debbca49682c3224a2ccada605481c068ed8fa18ea9c562b8a2840a",
+      "ai_review": {
+        "grade": "MAJOR_ERROR",
+        "rationale": "The contour crosses a bright diagonal band and joins the lower triangular patch to the upper body."
+      }
+    },
+    {
+      "code": "X173",
+      "source": "654fe14d03be7db7cdfe5ff3f13634343fc88a168e2ab2c5dfa84a83ce0cd693",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X174",
+      "source": "4346c679c8b44bc0c6842de2daa8e3da6e970b062eab2e4266915f40f5af9b7a",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X175",
+      "source": "3f1d822c43ab19d2aef592dc3ded7146a5391097d03dd8b74f87d6238de6bc8c",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X176",
+      "source": "4ac8903aae003f7152932bc9dd637e45d867a57a831ba4864fbace101f61cac0",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9720597790773229,
+      "iou": 0.9456384323640961,
+      "mask": "1f0cc54a341875f684fb20deede715d5551d34625db74a9f37d16f982a6c3834",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "Most of the long curve is captured but a small part of the upper-left cap lies outside."
+      }
+    },
+    {
+      "code": "X177",
+      "source": "1e0312cb7d541bbad050669abf69a82d96f9ecb528e4a6c6d379ecd3f2b42c87",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.945273631840796,
+      "iou": 0.8962264150943396,
+      "mask": "82cafe78e66bd047ecade27ce59b83d0e55ec90d04054861b01df8e95337d0fc",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The mask bridges the light and dark tips at the base where the boundary fades into background."
+      }
+    },
+    {
+      "code": "X178",
+      "source": "69f128a0730189c474ab8741015ee39873abe449d115f750d50a6739e2327aa3",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.966984592809978,
+      "iou": 0.9360795454545454,
+      "mask": "2e01c8c597a716de7470da38dc80f869488f6c37449a57a235f18d7ddc1f5618",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The outline follows the round cell through the narrow lower contact with only a tiny edge step."
+      }
+    },
+    {
+      "code": "X179",
+      "source": "fecdbb190f7081d71a33f1cdbb1eb63f6d692ab90bb86ce256560decfe6c79b2",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9478499542543458,
+      "iou": 0.9008695652173913,
+      "mask": "f9c04441e7e549dba909f65d98852828a3a7eca76e0a3cccabf3741f2a0d397c"
+    },
+    {
+      "code": "X180",
+      "source": "8bc5331d5e9a92fedac7f832592b57c36a51a5724ec4e6652db5c640b221c6ca",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9611486486486487,
+      "iou": 0.9252032520325203,
+      "mask": "75b906755ac060b8b1513925d22305b28d8c0516bbe4a79576f29ac0fcb291cd",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The central rim is enclosed and the diagonal neighbour below left stays separate."
+      }
+    },
+    {
+      "code": "X181",
+      "source": "fb55cdae5b6c0d5fb98c6764d1897094dd2f57f45f53dc98c70bcb10cc420875",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9766718506998445,
+      "iou": 0.9544072948328267,
+      "mask": "f813a8ed7251261adc59697925ce6122be35791cdedfbf7f7fdd9b0d06e99cb6"
+    },
+    {
+      "code": "X182",
+      "source": "369356aea88c42c7259a61dc8111aa1c81003c39a1d40364dee803bd4b5720ab",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X183",
+      "source": "8becea6ca80e6760768ca12ca932f566753c6e8c8cedd731f8c9d10dfdc7e432",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.8744855967078189,
+      "iou": 0.7769652650822669,
+      "mask": "1002c55562328b3524220e01b87d6466ebbd352279b438a7d01d488825751857"
+    },
+    {
+      "code": "X184",
+      "source": "faa88c64b148b95ceda69ed1939f3b4a6c66e8ebc52e469302b5637af8a5421e",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.91701244813278,
+      "iou": 0.8467432950191571,
+      "mask": "e4695fe49a1ce5f0992219acc750318a4a0cc0ac36aca3921d072d90503fd33f",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "A sharp inward notch interrupts the lower-left rim beside the diagonal band."
+      }
+    },
+    {
+      "code": "X185",
+      "source": "6269bd9cb87176e46790fb65d9f31d208b670e515dab33652d79381cd3d75125",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9598603839441536,
+      "iou": 0.9228187919463087,
+      "mask": "381ba73c5d85010ce23288343bc9009c608c2f42987eebaca579e6a2f3deafc5",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The right curve is visible but the left lobe fades into the background. Its extent is ambiguous."
+      }
+    },
+    {
+      "code": "X186",
+      "source": "0c13ec8fa3b69e2d11a26175b87092fa9fafcb9ce6a91ccb8509e2cae743f9c5",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9325396825396826,
+      "iou": 0.8736059479553904,
+      "mask": "99806d0c1a653051186a9e0b5f75ff98452a31efdf09b9a69c1e4e720d4eb409",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "Multiple left-side contacts and a weak lower rim make the lower-left boundary difficult to assign."
+      }
+    },
+    {
+      "code": "X187",
+      "source": "8c26eb92668db90bcccd9e7ce623dba798eb1b3a27b69a384bc275ab1270c8e5",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9556650246305419,
+      "iou": 0.9150943396226415,
+      "mask": "f11bcc7b9a417fae2208a00448914498cd30b3d96986ab720ac1a135e28dfd1e"
+    },
+    {
+      "code": "X188",
+      "source": "bbec387c50140af43fad2694c9cefa6754ed29f94b5c37ef033240e13ddaed81",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8745019920318725,
+      "iou": 0.7769911504424779,
+      "mask": "d34cb4dec3ead867c232eef21532346edaa10002e62e2fe4928f619cd84d74ac",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "Both bands of the bent body are captured from the bright lower tip to the broad upper end."
+      }
+    },
+    {
+      "code": "X189",
+      "source": "f970e24a0faef671d272f6c874bc9ed3fd051dbbeb4b16780b55b2227d088b04",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.9442282749675746,
+      "iou": 0.8943488943488943,
+      "mask": "fa45032731bc038945641fe6f0dd222455bcbd848f29cb97f60fe9c1e5e45a5d",
+      "ai_review": {
+        "grade": "GOOD",
+        "rationale": "The tilted oval follows the visible side rims and stays separate from the lower-left shadow."
+      }
+    },
+    {
+      "code": "X190",
+      "source": "806c3a79b1728547e46b937932ae911b763872a506e11f69609ebf2dd1468073",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.951061865189289,
+      "iou": 0.9066901408450704,
+      "mask": "77ed6e105238ce41c088702c81fb6163c824295bedd6aac614283befcbb09f07",
+      "ai_review": {
+        "grade": "MINOR_ERROR",
+        "rationale": "The lower inner edge bridges a short indentation and the right tip appears squared off."
+      }
+    },
+    {
+      "code": "X191",
+      "source": "807a570000dc1d01137600c0761896c92903dc7dc41670e730435c5cf564327c",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9848121502797762,
+      "iou": 0.9700787401574803,
+      "mask": "a04ec6e17ed8b8cf4238830d6ea65d4aea31181d5c256140dc20981fdf03827b"
+    },
+    {
+      "code": "X192",
+      "source": "1215a102d0174fee01a7f081b212210b4def21de30905991396f280d27d10f8e",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X193",
+      "source": "435838d464cde90ec0511d63f013b96266aafbd59432b5fe27616e35a51cbba6",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X194",
+      "source": "61ee251f3126d2bc704f731d8cefe34a3aec89666e76f0ffdea0d8a195afcd0b",
+      "status": "centre outside proposals",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X195",
+      "source": "13f0f92fd49b074fd98797d11d2f547fc52642949d8a1ea8017878788e867ae4",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.9804169298799748,
+      "iou": 0.9615861214374225,
+      "mask": "343158793de6c29a402ffc8b2e299475853bcc0b28d907d3329cc91efdf9c33b"
+    },
+    {
+      "code": "X196",
+      "source": "14c0d6e261b891b4abd100cd462b015475ea051520c1ea991ee564ddc9307ec1",
+      "status": "no instance",
+      "m2_had_proposal": true
+    },
+    {
+      "code": "X197",
+      "source": "4864c5d8a0b62f081a11e93de6bb128ca6e597a59dcfe791ab8d57b7c9285a51",
+      "status": "no instance",
+      "m2_had_proposal": false
+    },
+    {
+      "code": "X198",
+      "source": "7b290f39e35981bbd3c2b07050079eb1b20a2129f60cf0ae40ea99252ae3b1ad",
+      "status": "requires human inspection",
+      "m2_had_proposal": false,
+      "dice": 0.8262910798122066,
+      "iou": 0.704,
+      "mask": "4eed331fac0910267461c2afae98cf4bc2ef34125600d1f059816b81413c32d9",
+      "ai_review": {
+        "grade": "UNCERTAIN",
+        "rationale": "The long lower band meets the upper structure on the left and the separation there is indistinct."
+      }
+    },
+    {
+      "code": "X199",
+      "source": "98ddf3f541e942c1dd89351c7dee8ec370a11021ce98016b452f64be0aa8c6ab",
+      "status": "requires human inspection",
+      "m2_had_proposal": true,
+      "dice": 0.95361380798274,
+      "iou": 0.911340206185567,
+      "mask": "0ab35e6ca558959040226fdf32290aec727cb6a582283aa1fba352b77ca630ca"
+    },
+    {
+      "code": "X200",
+      "source": "c62cd4ff317217fcb0bc5d4027369e9d63d9fa9ddd36faad0231e70ef19ef14f",
+      "status": "centre outside proposals",
+      "m2_had_proposal": false
+    }
+  ],
+  "reviewer_type": "AI visual inspection by Codex",
+  "date": "2026-12-17",
+  "human_approval": false,
+  "source": "https://doi.org/10.20383/103.0916",
+  "credit": "Shrestha et al. 2024, erythroSight, CC BY 4.0. Derived crops, proposals and AI comments.",
+  "inspection": "Visual assessment of magnified source, binary mask and outline. Exploratory, not blinded or independent validation. No measurements authorized."
+}
