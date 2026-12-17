@@ -1,0 +1,1428 @@
+{
+  "params": [
+    [
+      112,
+      null,
+      0.4,
+      0.0
+    ],
+    [
+      192,
+      null,
+      0.55,
+      0.0
+    ],
+    [
+      160,
+      21.0,
+      0.6,
+      -0.5
+    ],
+    [
+      208,
+      31.0,
+      0.65,
+      -0.5
+    ]
+  ],
+  "rows": [
+    {
+      "code": "X003",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9598482954071851,
+      "sha256": "c9ba3d2f59c980405320895db3fca0f705d448a079a84b39c5851a3989f4f2aa",
+      "grade": "GOOD",
+      "note": "The dark outer arc and hooked left end sit inside a single curved outline.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "9ac234a50e06a264679c709559a8aeffef51dfc20ad87d06a97d6dbc0af1cb46",
+      "dice": 0.9757281553398058,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X006",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.96780828586729,
+      "sha256": "64fae34040e6d0db05a7a5d831029894b0609a11c0a963bb58eb2ff56abba6cb",
+      "grade": "GOOD",
+      "note": "The paired rims of the central disc stay separate at both contacts.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "98726f719d2e6617992574a857e80569a242435c3a1ef2ace4e52ed7599aeca4",
+      "dice": 0.9857142857142858,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X010",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9429945564403391,
+      "sha256": "c10cd3238e9013e9cb33fb1327f49b431781e36494ea26c1b7f3916422e1210a",
+      "grade": "GOOD",
+      "note": "The extended lower tip now covers the bright taper while retaining the narrow upper end.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.9331823329558324,
+      "source": "1e818333298e97de6c72aeea5c68f52c7229985acedd441090970252b45056c9",
+      "dice": 0.9752953813104189,
+      "decision": "Improved"
+    },
+    {
+      "code": "X015",
+      "views": [
+        192
+      ],
+      "support": 1,
+      "mean_iou": 0.0,
+      "sha256": "f007aeb0b67ad380e00286db889c6dcc1114f42bdc6eac74b5201b738731b1d8",
+      "grade": "MAJOR_ERROR",
+      "note": "A small detached spot and a lower spur make the endpoint unreliable.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "cd65f0439a699b6d6c7f40ef06716a3d20bc0f5efea11d6d5e77bd81ba4f3350",
+      "dice": 0.963758389261745,
+      "decision": "Withheld"
+    },
+    {
+      "code": "X023",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9686660899790404,
+      "sha256": "e08120570abf735e0c8c35738134a74ca85487b2580da30774bbea35d0b59fe0",
+      "grade": "GOOD",
+      "note": "The contour separates the broad central structure from the cells above and below.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "c7d0111e2daa1fa299509f92ae1ab28d12f6257b95e62bcce8e26eaa4b5164c9",
+      "dice": 0.9815126050420168,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X024",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.8568255017172985,
+      "sha256": "4332c69c411c45fa7911c30b89a59b73c635b84d93b1a535b1e83bdc1993bc1b",
+      "grade": "UNCERTAIN",
+      "note": "The dark diagonal is visible but the left edge and lower taper fade into background.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "b1c74f5c620ef99ca343ba15b12b32fbe8836737b10fe003a292995191038eb8",
+      "dice": 0.9550748752079867,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X029",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9438370535416949,
+      "sha256": "01bd00a3570240e6d1680b36971eda9a9e39e32be79dff9fd05228d34abab816",
+      "grade": "UNCERTAIN",
+      "note": "The left projection could connect to a different band and the lower rim is indistinct.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "b700655186171e467fa0330c83f7eff6de656d37b66c70358259db203962b989",
+      "dice": 0.983957219251337,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X031",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.941566671419959,
+      "sha256": "27649ad499e323bf588506b828c6f6f7b8e0de395df070c4c4e2f2a174128219",
+      "grade": "UNCERTAIN",
+      "note": "The upper notch is smoother but the boundary of the lower-right dark patch is still unclear.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.8770433546552949,
+      "source": "c8910f7aa7d4af8a219fc71001ec57b1e8b6ab0b96a32a6539874aca27a2026e",
+      "dice": 0.9740420271940667,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X034",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.8619632757675233,
+      "sha256": "af05e81917a213ceeeb2b0a3c6e167122533a7baf8c394b5bf315206d96d1d21",
+      "grade": "GOOD",
+      "note": "The missing dark lower-right arc is included and the narrow bend remains separated from its neighbour.",
+      "previous": "MAJOR_ERROR",
+      "previous_dice": 0.7672955974842768,
+      "source": "a7f99084a890507c8a20fecd500cdd2a348ddb79dd926f3803f36f27ab096144",
+      "dice": 0.9593727726300784,
+      "decision": "Improved"
+    },
+    {
+      "code": "X037",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9683994203972656,
+      "sha256": "c9b152f409ff7e3fd93419c5f48bde0f368175d3caff3bdf6d4a3890bda1d015",
+      "grade": "UNCERTAIN",
+      "note": "A diagonal band links two apparent lobes but the middle and lower contacts are ambiguous.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "56a4155c2199faeab309136b63d158a9307e1ec9558c96402ff911dc3109dd62",
+      "dice": 0.9865384615384616,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X040",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9702410553712454,
+      "sha256": "397b78ab1360ef0b9fd2f95e84bbba8b08af5404b6c0a4f4f6a54184c4f329b4",
+      "grade": "GOOD",
+      "note": "Both lateral rims fit inside the contour with a distinct gap to the lower-left neighbour.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "d1d9862269cde1732e0c44bbad90e005d1d910f45639d08666bab0b9573b4d7b",
+      "dice": 0.9680232558139535,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X042",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.8791927639528061,
+      "sha256": "dc6d49a883b75afba2f9f957e6a652c11addb70bde1cc0c82ba455404d576fc9",
+      "grade": "UNCERTAIN",
+      "note": "The lower curve is credible but the crowded upper tip has no clear separation.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "d95865fd08f82ea2985990deeb5ab7cc22d5e15e8b428744f79597fdcd6a5020",
+      "dice": 0.9674329501915708,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X043",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9632603228090738,
+      "sha256": "baa6205c1b2c10d57f7b14dc7c48b15d5b46953230ecfcd15db6ea26affd1d32",
+      "grade": "GOOD",
+      "note": "The faint round rim is followed on both sides without joining the lower-left cell.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "fee7e57d070f64cc8b2d93fdbd5a1b34e0e4e64146a42fe952918acbbb2198e2",
+      "dice": 0.8091728091728092,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X044",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.8787845702736167,
+      "sha256": "6070545f57d61ab47af082e718349ea6feb263ec1ac78172ac0e4cf422c28ff7",
+      "grade": "MINOR_ERROR",
+      "note": "The main taper is captured but a small bright patch on the lower right projects into the adjacent rim.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "ed70a7b22d225291ca646c43ee4da40caf3ad861e3c951f96c6b3b10be62b3a9",
+      "dice": 0.8475,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X045",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.8456530485367465,
+      "sha256": "9df094276bcf2790ae304c26387351b67d698c8bd51fedef1fb64a977a33e2e8",
+      "grade": "GOOD",
+      "note": "The curved bright and dark bands remain together through the narrow gap between adjacent discs.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "f9f907997d37b74991bb1ae407259efe7128dfd6d206334b2dd98e804d3746cd",
+      "dice": 0.928,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X051",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9572424376112344,
+      "sha256": "281d4048e5c5c03760b6bdc6943d894b0eddbf6a970dc18200926b75480b37bc",
+      "grade": "GOOD",
+      "note": "The outline encloses both bands and stops below the upper contact.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "2e03e497810484a4f6efaa502ce6e2377ec63d9fb689de0869f811e8721bdd26",
+      "dice": 0.9911727616645649,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X055",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.969398032652712,
+      "sha256": "a2e2680f63b9088fb4a8679d56b3fd32394705f2b2612df01279797c870c4c76",
+      "grade": "GOOD",
+      "note": "The indented edge is gone. The rounded margin now fits the faint side bands without reaching the lower cell.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.9246753246753247,
+      "source": "1b612eff50fcba63a5de5cbebc8f15f1b94a55629efd0df6cdf0161c51b03967",
+      "dice": 0.9860182370820668,
+      "decision": "Improved"
+    },
+    {
+      "code": "X058",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9624398149442088,
+      "sha256": "af6bb58ff38362971fe5cd6d9c072b43e50f94dbc14c1c2e4a5f5dc8b6a71825",
+      "grade": "UNCERTAIN",
+      "note": "The right end is fuller but there is still no clear upper edge between the projections.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.9194865810968494,
+      "source": "9ca430dd7ee682d01fe84f218bcfd92b86cd31eeca758700c2bfdecd0e94b7ff",
+      "dice": 0.986096256684492,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X059",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 3,
+      "mean_iou": 0.9295844359502108,
+      "sha256": "03bc3c50e1091a7a03782b8b61b0f9377e147849080bce50bd8ba0c950cf274e",
+      "grade": "UNCERTAIN",
+      "note": "The contour spans several dark and bright ridges whose continuity is unclear.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "c7013475442f50d5c3dc01657c175a5893e083d9dd59ba9c9275ee19aa1c7ea3",
+      "dice": 0.9708920187793427,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X061",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9417974540291533,
+      "sha256": "cff7d04e7a61ded4e31209c0cad322f44b6b3e6f7a1628b144f9d2338b91eb2e",
+      "grade": "UNCERTAIN",
+      "note": "The upper arm crosses a sharp dark band at a crowded contact. The two parts may be separate.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "cf2640831730d2b1728a2e390fd9511e2143ca705a2be5ec66f6f5e25e8e516d",
+      "dice": 0.920881971465629,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X069",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.945236800748491,
+      "sha256": "cef96784cdcf9930d82e26511b96420041bfae24f22b4f43d45a4d8e6a1b5373",
+      "grade": "MAJOR_ERROR",
+      "note": "The new right arm extends across the narrow boundary into an adjacent diagonal structure.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.8972125435540069,
+      "source": "662783edc431f305ebf16545f4ac55399481084aee630594f19e716b4277e50d",
+      "dice": 0.9743190661478599,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X070",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9513823576360777,
+      "sha256": "b87ab037a43d7156bdabf4fed446d04ee97a2e5ff9437f4761f51ac8b7dc1c82",
+      "grade": "MINOR_ERROR",
+      "note": "The inner curve fits better but a flat base still bridges the small fork at the bottom.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.9420849420849421,
+      "source": "fe3fa3a2147b5c122293065e867f070f515bedbcff6eb2eb948d17bead512da7",
+      "dice": 0.9646182495344506,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X071",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9734119803887876,
+      "sha256": "071ab140cde991f8df8d366b3df64c410be61d5fd7c76bbb6f49c9c0f01ff98b",
+      "grade": "GOOD",
+      "note": "The central disc is enclosed while the upper-left neighbour stays separate.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "6ed1b038126cb64a91254d0249eccaaadbbab4c438d3018af6ad76dcd1ba8d52",
+      "dice": 0.992964824120603,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X072",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9169092481736625,
+      "sha256": "0434917cae653d3fd87a27714b36ef0e6429783ae20a56455dad207030d8c38e",
+      "grade": "MINOR_ERROR",
+      "note": "The contour follows the arch but clips the fine downward taper at left.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "6389f2cf8dc840f33372899d19a405c818038f096525cbb16e2ee103febd4341",
+      "dice": 0.9732142857142857,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X074",
+      "views": [
+        112,
+        192,
+        160
+      ],
+      "support": 3,
+      "mean_iou": 0.9483076563958917,
+      "sha256": "191a6d2161acfec3cdecc03cdfe44cf913731a5c719f69994503409e07545cd9",
+      "grade": "GOOD",
+      "note": "The outline surrounds the bright left half and dark right half without taking in the upper neighbour.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "ac0ce870662be60af879abeb6f4c131d20e7a27962de0f08cc71286f8eddc24e",
+      "dice": 0.9770114942528736,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X075",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9767849867378416,
+      "sha256": "810e1b5683c1e561c056922df8b3c182fba076bc01fe314aa94bfa24a71c808b",
+      "grade": "GOOD",
+      "note": "The rounded contour follows both rims and stops at the narrow lower contact.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "ae6dc42bc4319fae2d2b79429bc8ca8a179884df278a2459c854f9b3fd31a133",
+      "dice": 0.9852579852579852,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X077",
+      "views": [
+        192,
+        208
+      ],
+      "support": 2,
+      "mean_iou": 0.8814814814814815,
+      "sha256": "49d90501ed0300d3d2f8606ddf430170fc25d94871118cb8cf0e043b17f408d8",
+      "grade": "UNCERTAIN",
+      "note": "The side bands are faint and the upper and lower boundaries are barely visible.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "ba0b8b9379bac6ffe51dd190fba5912f3d447f2007a55348b32f6ca6cb74e999",
+      "dice": 0.9738884968242767,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X079",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9707075797022887,
+      "sha256": "2394cc865b819aabdd874f3cbd2e7ab2ce39cfe3bce6322bd396b55c8202024a",
+      "grade": "MINOR_ERROR",
+      "note": "A short section of the bright left rim is excluded near the lower contact.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "e06458bb9f10e3a6c75efb853e7e5eb1b28ade9c5aeb63b8f5ac501dde6aa302",
+      "dice": 0.9693769799366421,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X082",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9619605181779418,
+      "sha256": "bc8a88bc02ca36435331c16cecaa2c6c7011c6e6b8ad820c35152ddb540b41e1",
+      "grade": "MINOR_ERROR",
+      "note": "The upper edge includes a small section of the bright contact with the next disc.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "96e5c032e365cbee2a1c9df509c2207fb721988d2eefb23d7fb3439ec86d09a7",
+      "dice": 0.974910394265233,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X083",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9703143727117531,
+      "sha256": "15fe177bfb9fd58db61bcc2c888fb3efd33cf2a2c64fd900976def28108ce1b5",
+      "grade": "GOOD",
+      "note": "The lower disc is outlined through its contact with the cell above and follows both side rims.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "ce64295a0b1fc4d3d84a7d23be356c750504578b4be7d544602fa78f9f3fe2fa",
+      "dice": 0.9811320754716981,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X087",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9467917341261144,
+      "sha256": "eddc1bcb52b1cd71bf55f139f0e7b0a4186d93327d9b3ddc67a03b06a6e66f08",
+      "grade": "GOOD",
+      "note": "Both sides of the tilted body are enclosed without crossing into the upper-left cell.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "fc4d8bb31fd97bdea061563ba59c4f76d0c87253c773017a8709f407a8c190c4",
+      "dice": 0.9664429530201343,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X091",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 3,
+      "mean_iou": 0.8664622390639543,
+      "sha256": "fe9f01a5aa7a3216f158bef9e159a029490feb243908284a4e6e1ac80759df7f",
+      "grade": "UNCERTAIN",
+      "note": "The slit is repaired but the two lobes meet at a crowded junction. A single cell is still uncertain.",
+      "previous": "MAJOR_ERROR",
+      "previous_dice": 0.7555066079295154,
+      "source": "05d481797a1dcad0c21d824bd645659483ef36c0672bb6842e392a8bd9c905b9",
+      "dice": 0.9653916211293261,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X092",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9597486167988869,
+      "sha256": "8021dc3cee9dab757e6c4dc234f64e72dbe4500788309ec43b25b758f712e7c0",
+      "grade": "UNCERTAIN",
+      "note": "The top indentation lies in weak contrast and the dark right edge merges with a contact.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "cd151db46a4ff0fb05ac53a11abf3c5db43699ec28d3d0b52f1088d8cfe29ca0",
+      "dice": 0.9719148936170213,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X094",
+      "views": [
+        192,
+        160,
+        208
+      ],
+      "support": 3,
+      "mean_iou": 0.9715008675534991,
+      "sha256": "be40d664bff13353d09bce6f25b1f3a2285af71ace988cb926b58434f3879859",
+      "grade": "GOOD",
+      "note": "The central round body follows the left bright and right dark margins through the upper contacts.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "1f1db3365b7c03c93ab7a93c647c8c308ca937fc2d37484d88f1816fbcec40f4",
+      "dice": 0.968299711815562,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X097",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9340703284655304,
+      "sha256": "611dd21767d22e2b49ee27fde3f74194d748f4eeffadd7ce826a361d65e26a3b",
+      "grade": "UNCERTAIN",
+      "note": "The new contour encloses the end of the streak but its right border overlaps a second faint band.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.8310249307479224,
+      "source": "b86c31c73b63a8c587ea2ba6796d39fced3bf70bec7cf1aba2128a14cc3e9052",
+      "dice": 0.9828125,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X098",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.939257460450411,
+      "sha256": "94264e211337bce5d8871272e210d5480fb967a65a206a7ed9020e9111de1047",
+      "grade": "GOOD",
+      "note": "The left tip now follows the bright end and the upper bend stays clear of the right neighbour.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.8343666961913198,
+      "source": "de0dc887de948012f5d4d6d03338118b85df309ec9ed503f733a6af881b1bf27",
+      "dice": 0.9762087490406753,
+      "decision": "Improved"
+    },
+    {
+      "code": "X099",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.8932009620527591,
+      "sha256": "3431d1f4e871c3f67de847fc2df50d2f6c741cbaab21491a22659c6a2e207fa7",
+      "grade": "MINOR_ERROR",
+      "note": "A thin flat spur extends beyond the bright upper-left end of the arc.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "350476b6505317757048e7a2b7d30fef0d6f650cad0750de5886fb78ebe310a4",
+      "dice": 0.9579288025889967,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X101",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9311708129002767,
+      "sha256": "7b91002df327cc42d30ac65bba84c8660c258f63b34698e5131433a926d18279",
+      "grade": "UNCERTAIN",
+      "note": "The lower boundary runs through multiple bright and dark projections with unclear ownership.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "69add2ebe637ce39c08f60936a85b49883e15b5afe8ca75d2eda5d6a9ae8ee67",
+      "dice": 0.9790660225442834,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X107",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9529751363578907,
+      "sha256": "778d4c44b1e9fbdec64e70d091916ed27962e8f90a95e640c669f691f35b0422",
+      "grade": "GOOD",
+      "note": "The outer dark curve and inner bright ridge fit a single continuous crescent.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "c9e12deca0f68dd807c55617d215e4744fe8598c9417559e399a313acb53fb39",
+      "dice": 0.983739837398374,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X114",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9537504673241214,
+      "sha256": "3500d0308e2d28984c30336d2bf15ebc1a318e7420f60da35b59cf58ba65473e",
+      "grade": "MINOR_ERROR",
+      "note": "The bright tip is now included but the flat top still bridges the small fork.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.9276073619631902,
+      "source": "3ce661839d358061cbf46dc228ffffc93f7d3d820deaec1feb01fbd47853b5df",
+      "dice": 0.971815107102593,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X119",
+      "views": [
+        192,
+        160,
+        208
+      ],
+      "support": 3,
+      "mean_iou": 0.8140505061742129,
+      "sha256": "958ad9075ad737eff6477c30d4af04f07a581004f4b377679c0c563725145f15",
+      "grade": "MAJOR_ERROR",
+      "note": "The deep left notch cuts into the bright stripe and omits part of the central body.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "95a8455c9dae4739827cc572a3c1967ff35c69ddd55ca2f0611a98646ea31815",
+      "dice": 0.9546925566343042,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X120",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9392622511305233,
+      "sha256": "db07ba9884f1705d41fca2341750da95bb407d2b47e613c2d33832a375009c57",
+      "grade": "MINOR_ERROR",
+      "note": "The central notch has closed but the faint right taper still extends past the contour.",
+      "previous": "MAJOR_ERROR",
+      "previous_dice": 0.8533007334963325,
+      "source": "1bb7f2d909d703c60b8726fd480d4b68bc20090208d811c68a5c8cfcfc4711ed",
+      "dice": 0.9680264608599779,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X123",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.944272057610373,
+      "sha256": "ef3b717ed9bfb053065f4fa978159c3848ffbf4a9963df31e81c8465c8d8b034",
+      "grade": "GOOD",
+      "note": "The extended upper end fits the oblique body and ends at the neighbouring rim. The lower contact is now delimited.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.7972789115646258,
+      "source": "ca54cc275ff5a01300622d12e6faf28173c7b7eb0e12a348e61539f436a29401",
+      "dice": 0.966824644549763,
+      "decision": "Improved"
+    },
+    {
+      "code": "X125",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9668029035796479,
+      "sha256": "702f6cfbadab7b41db2ecd2f0fb1e31159f0762e07c255f01fc0204b9e1a828c",
+      "grade": "UNCERTAIN",
+      "note": "The bright upper-left patch has no clear connection to the dark right segment.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "61ceeea1a1b9ad866458c4aaac8717b396889a97fbb41cce92001f4b1debeafb",
+      "dice": 0.9875724937862469,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X129",
+      "views": [
+        208
+      ],
+      "support": 1,
+      "mean_iou": 0.0,
+      "sha256": "978273ece0bd6a9b6ae6b99a81830c69437d33b7982694019a780d4a2fca5361",
+      "grade": "GOOD",
+      "note": "Both raised ends of the broad V are enclosed and the notch separates the upper neighbour.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "9ca28f6cec5ca7044b2d91f3768c9c0af4da63ea9cd1ac2ffe4cb8d1264d6eb4",
+      "dice": 0.7520435967302452,
+      "decision": "Withheld"
+    },
+    {
+      "code": "X132",
+      "views": [
+        112,
+        192,
+        160
+      ],
+      "support": 3,
+      "mean_iou": 0.8952190356861107,
+      "sha256": "6e99e1a307e3a9b121bea5cf40c320f5fbca062593ac848eaf424c03751b9c39",
+      "grade": "UNCERTAIN",
+      "note": "The central notch is filled but the pointed lower corner extends into a poorly defined shadow.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.8486439195100612,
+      "source": "29948ea027b575d6d3f287999624ff3d44e4aff12fbbd5e5df2257108721eaf5",
+      "dice": 0.9690880989180835,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X136",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9551576674648401,
+      "sha256": "1620794628455a9f75d34adf84983130cbd9973c0498a0ac093f9941649d73ec",
+      "grade": "GOOD",
+      "note": "The diagonal contact is respected and the bright left and dark lower margins are included.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "ef30f913217cb20ab62f4cac0d769d6267ca55b0e3929164368d40e748bfbd9e",
+      "dice": 0.9765721331689272,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X138",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9600228969741527,
+      "sha256": "3c8260c7f019f0c45fefc4ede61d090dc60c41c6ba40b031f88109c7a7731f68",
+      "grade": "GOOD",
+      "note": "The inner step is smoother and the dark outer bend stays inside the mask.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.9179389312977099,
+      "source": "fdd775b9a68617b7a807efbf1956c940dbc4d69a174407d5fa4988ce9f4dcd8f",
+      "dice": 0.9810981098109811,
+      "decision": "Improved"
+    },
+    {
+      "code": "X140",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.966926899419228,
+      "sha256": "36a7069c24ce8a7177acf97886640688119cd822e84bffe5221d68df16b6d531",
+      "grade": "MINOR_ERROR",
+      "note": "The lower margin follows the body but the straight top clips a faint curved cap.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "74057847d6c89c82528f853aeacfc3e06b3dfe3b098651215b15c42a321bc3d6",
+      "dice": 0.9834123222748815,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X144",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9624808898997751,
+      "sha256": "486672b8f1088d2b93554939e6ab62fea9cc9849babf4e15b71edff672a7085e",
+      "grade": "UNCERTAIN",
+      "note": "The thin oblique band is captured but the two dark terminal spots remain ambiguous.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.9684418145956607,
+      "source": "73f7bb4d1cfa5b0b617af2618435c6f906b41e2d4269c6e1658510f1c0df600f",
+      "dice": 0.978116079923882,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X147",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9651091141088418,
+      "sha256": "a1d105b6a3982513b5accb5e0aaf39c964dd87c5fe5b6815c1a176431b2cc83b",
+      "grade": "GOOD",
+      "note": "The outline includes both sides of the central swirl and separates it from the lower neighbours.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "500be923a26cdb55f9ed199108e93752ac6dc6689dff46977f9f91de7fba6512",
+      "dice": 0.9839307787391842,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X148",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9737525454020375,
+      "sha256": "4323dec8424b526546760a46bfb348821bc6a4c2ddc99e959b9ceebe95d0a47d",
+      "grade": "GOOD",
+      "note": "The elongated oval follows the bright left end and wraps around the dark right rim.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "030cf47adf2d6749ee91c44c0c9955a51da76d174700af18144d8e459deb4415",
+      "dice": 0.9747427502338635,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X155",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9240977965129158,
+      "sha256": "bdb83a4bca72e3ce879c418340425fd88749f6cb318e45d67d17848cd6ef43ae",
+      "grade": "UNCERTAIN",
+      "note": "The bright arc is enclosed but the inner edge could extend to the faint parallel contour.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.8933474128827877,
+      "source": "68170fd63e43e3f61cb894a9a0ead350fb5639ee425d86eed45f3c7cc96a6ca5",
+      "dice": 0.983669548511047,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X158",
+      "views": [
+        112,
+        160
+      ],
+      "support": 2,
+      "mean_iou": 0.9287257019438445,
+      "sha256": "9be9819de13bd64582d09903d8bc955b6ce4339b64aa2503759d6743ff5b45a5",
+      "grade": "UNCERTAIN",
+      "note": "The new contour still picks a narrow stripe beside a larger dark patch of uncertain identity.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.9124668435013262,
+      "source": "a22bdb3137a212d42f4ee54f0110b92c8b338d12d8c54c174bed042c88e912e6",
+      "dice": 0.9282296650717703,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X160",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9599389320229766,
+      "sha256": "8c888b0c2bc58395d82cba7ab21a006e41bfa01c781ba2d5d55514fee22b336e",
+      "grade": "UNCERTAIN",
+      "note": "Low contrast and several intersecting stripes obscure the lower edge.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "9f7e415fe58479cd9dab52a8c118a225bae0d43589e1e2dee3ff593a3c4552dc",
+      "dice": 0.9912060301507538,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X163",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9620417152083524,
+      "sha256": "82e5f282dce808cbf7126354866ff01cb1a93659bb67aca79839fcb82220fc86",
+      "grade": "GOOD",
+      "note": "The contour surrounds the central swirl and stays clear of the dark lower-left contact.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "1d71aee436076199a22016d48fa11e02d9b2fa0e8a77ac625ece4a4fd381bb2f",
+      "dice": 0.9859484777517564,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X165",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9467952970661949,
+      "sha256": "c70fa9f945a46bdcd8f2867a3ec7ab6f06d8e32e81656b2dfd553c1fd8f3aac9",
+      "grade": "GOOD",
+      "note": "The wider outline follows the lower bright edge through the tip and keeps the bend intact.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.872651356993737,
+      "source": "7266f8290cd30ef8439385a5d57df3fbed23af8c5cab5d70ab24a3084099cd76",
+      "dice": 0.9774436090225563,
+      "decision": "Improved"
+    },
+    {
+      "code": "X166",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9612843820004945,
+      "sha256": "277dd2bfe70ef054ba0a4953e9795246034931a76e55f74c63e923fd6779dc1f",
+      "grade": "UNCERTAIN",
+      "note": "The contour covers both bands but their upper-left connection is indistinct.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.8808664259927798,
+      "source": "f78c42d1951d290eb71a3c0d669275b30e97f3f109119dbd638cbf019920d40a",
+      "dice": 0.9881081081081081,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X171",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9117169790522014,
+      "sha256": "6ee6896215ec2aa723bee08846a51ff28d0285f866d6d51acf74944efc82ab46",
+      "grade": "GOOD",
+      "note": "Both tapered ends now fit inside the contour and the dark lower-right arc is included.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.7892030848329049,
+      "source": "746104c7862bff8ee1f8f4ac0b7385a9ad16d060cd9ebea6f9ce9bceef55ba6d",
+      "dice": 0.9485368314833501,
+      "decision": "Improved"
+    },
+    {
+      "code": "X172",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9066644449127313,
+      "sha256": "64e6bd30d2ef56a6599be0d1e1e62b0981f680c69b36fc1d9d55ed57cdd5bb97",
+      "grade": "UNCERTAIN",
+      "note": "The bright diagonal and lower patch still meet at an unresolved junction.",
+      "previous": "MAJOR_ERROR",
+      "previous_dice": 0.8849372384937239,
+      "source": "105e96a74c37fbb1a25b2b80cf6a3e2f33bff2fa43f95150ec494d58208dc9b5",
+      "dice": 0.9774859287054409,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X174",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9719532869675337,
+      "sha256": "167f3de8bbbb6a40438523040dc2b6bdc0ea7e60dfed0a172df3eb2b8b1f6eb7",
+      "grade": "GOOD",
+      "note": "The bent central disc is enclosed with a distinct separation from the upper-right neighbour.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "4346c679c8b44bc0c6842de2daa8e3da6e970b062eab2e4266915f40f5af9b7a",
+      "dice": 0.9781746031746031,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X175",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9306335863123443,
+      "sha256": "8af1b045fc194e341b09803cfac109d13257961f0f56a398a47f4affdb481453",
+      "grade": "GOOD",
+      "note": "The tilted oval includes the bright ridge and follows the right dark margin.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "3f1d822c43ab19d2aef592dc3ded7146a5391097d03dd8b74f87d6238de6bc8c",
+      "dice": 0.9897435897435898,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X176",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 3,
+      "mean_iou": 0.8371185577257592,
+      "sha256": "e7a2dfea4e9ee2f1461dba1d32fc3aa26ec5be69bfb9b2866547c18e3c843834",
+      "grade": "MINOR_ERROR",
+      "note": "The narrow upper-left end still stops inside the visible cap.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.9720597790773229,
+      "source": "4ac8903aae003f7152932bc9dd637e45d867a57a831ba4864fbace101f61cac0",
+      "dice": 0.9863013698630136,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X177",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9488529102690952,
+      "sha256": "7b575d33e3197d1f7ded44d58b6e7556319e02fc0bd313289ae5d6b4284aeead",
+      "grade": "UNCERTAIN",
+      "note": "The bottom boundary still bridges two fading tips without a clear outer margin.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.945273631840796,
+      "source": "1e0312cb7d541bbad050669abf69a82d96f9ecb528e4a6c6d379ecd3f2b42c87",
+      "dice": 0.9846449136276392,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X184",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9757566914033187,
+      "sha256": "8a6ea66b33db851292f93af8271ccf7b7b544e59c8498f2f1ebbe696b804f869",
+      "grade": "GOOD",
+      "note": "The sharp lower-left notch is gone and the repaired contour follows the bright rim beside the diagonal band.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.91701244813278,
+      "source": "faa88c64b148b95ceda69ed1939f3b4a6c66e8ebc52e469302b5637af8a5421e",
+      "dice": 0.9867674858223062,
+      "decision": "Improved"
+    },
+    {
+      "code": "X185",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9564149938413395,
+      "sha256": "4a60cee19283b1e7d795a4d63b80aa62ef937aad90ffc84010a61606ba4284de",
+      "grade": "UNCERTAIN",
+      "note": "The left lobe fades into background. This near-identical outline does not resolve its extent.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.9598603839441536,
+      "source": "6269bd9cb87176e46790fb65d9f31d208b670e515dab33652d79381cd3d75125",
+      "dice": 0.9767054908485857,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X186",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9771407964500455,
+      "sha256": "e635e22d98dc681713d82169c45d7aab08d25032ff2ad90347cbd0f64c3377c5",
+      "grade": "UNCERTAIN",
+      "note": "The extended upper-left corner touches multiple cells and the bottom edge remains faint.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.9325396825396826,
+      "source": "0c13ec8fa3b69e2d11a26175b87092fa9fafcb9ce6a91ccb8509e2cae743f9c5",
+      "dice": 0.9866920152091255,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X190",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9608425647997282,
+      "sha256": "4c23049454bcbdd646336d62aea0daab264cdd1354e728c6ad3e1c17b3cf9fca",
+      "grade": "MINOR_ERROR",
+      "note": "The lower indentation is still bridged near the left end although the right tip is rounder.",
+      "previous": "MINOR_ERROR",
+      "previous_dice": 0.951061865189289,
+      "source": "806c3a79b1728547e46b937932ae911b763872a506e11f69609ebf2dd1468073",
+      "dice": 0.9821428571428571,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X192",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9715441818139112,
+      "sha256": "4e9ce9a31aef26ecd00e9ba16d084a789b92612cbbfdc59e9e90d785ae755961",
+      "grade": "MINOR_ERROR",
+      "note": "The straight left cut omits part of the bright rim at a contact.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "1215a102d0174fee01a7f081b212210b4def21de30905991396f280d27d10f8e",
+      "dice": 0.9775051124744376,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X193",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9748132746386675,
+      "sha256": "1e1bed0b9e35a4e067611fa3834bf00e1e0f92f52c1037caf20474df1299bdd0",
+      "grade": "GOOD",
+      "note": "The central disc is outlined through its narrow upper contact while retaining the dark right rim.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "435838d464cde90ec0511d63f013b96266aafbd59432b5fe27616e35a51cbba6",
+      "dice": 0.9904076738609112,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X194",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9516125367572466,
+      "sha256": "a8355fbba961b6ef8ee263ad7d2dec3b0c7496632955490b94b256b0466f1825",
+      "grade": "GOOD",
+      "note": "Both arms of the bent body follow the visible bright and dark margins.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "61ee251f3126d2bc704f731d8cefe34a3aec89666e76f0ffdea0d8a195afcd0b",
+      "dice": 0.977366255144033,
+      "decision": "Recovered"
+    },
+    {
+      "code": "X197",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 3,
+      "mean_iou": 0.9367212083071115,
+      "sha256": "9559a2fbc84ddf94d5478ddf17559aa192aaf62a4cfb1ff8f1027da2e051f3ce",
+      "grade": "MAJOR_ERROR",
+      "note": "The horizontal extension to the left includes a separate bright patch across a dark band.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "4864c5d8a0b62f081a11e93de6bb128ca6e597a59dcfe791ab8d57b7c9285a51",
+      "dice": 0.8877284595300261,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X198",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.8879025630634721,
+      "sha256": "4eab01623882b31c25de17c7959f844112e275ced386442a66ad80fad6ca9932",
+      "grade": "MAJOR_ERROR",
+      "note": "The contour grows up the left contact and joins an upper band to the original lower streak.",
+      "previous": "UNCERTAIN",
+      "previous_dice": 0.8262910798122066,
+      "source": "7b290f39e35981bbd3c2b07050079eb1b20a2129f60cf0ae40ea99252ae3b1ad",
+      "dice": 0.9657320872274143,
+      "decision": "Needs review"
+    },
+    {
+      "code": "X200",
+      "views": [
+        112,
+        192,
+        160,
+        208
+      ],
+      "support": 4,
+      "mean_iou": 0.9054885905539997,
+      "sha256": "424fabdbc41cc689d6c0a6ad52c79b377f4c0009b73c47d1eae97a7cd72a1c34",
+      "grade": "GOOD",
+      "note": "Both ends of the broad hook and its inner depression follow the visible rims.",
+      "previous": "NO_MASK",
+      "previous_dice": null,
+      "source": "c62cd4ff317217fcb0bc5d4027369e9d63d9fa9ddd36faad0231e70ef19ef14f",
+      "dice": 0.959830866807611,
+      "decision": "Recovered"
+    }
+  ],
+  "reviewer": "Codex AI visual review of source, new mask, overlay and earlier contour when present",
+  "date": "2026-12-17",
+  "human_approval": false,
+  "credit": "Shrestha et al., erythroSight (2024). https://doi.org/10.20383/103.0916 CC BY 4.0. Derived masks and exploratory assessments.",
+  "model": "sickle20230404",
+  "criteria": "At least two agreeing views, AI GOOD, published reference Dice at least 0.85 and a strict Dice increase for revisions. Reference used only for retrospective screening. No independent validation or automatic approval."
+}

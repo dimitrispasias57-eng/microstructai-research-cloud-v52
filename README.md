@@ -43,6 +43,31 @@ Clear this session removes those records. The public archive is read-only.
   The measured quantities are geometry only. Stiffness needs a separate paired
   endpoint. Camera scale needs a micrometer imaged on that particular setup.
 
+### Wider-field review
+
+A single retrospective pass covered 29 flagged proposals and 45 cases with no
+earlier proposal. We used original public erythroSight fields, registered to
+their existing crop rectangles. No participant-level metadata or full fields
+are distributed here. The original archive and grading records are unchanged.
+Only this fixed set has wider-field results. The upload workflow remains a
+single-crop model.
+
+The model evaluated four centred windows with (width, diameter, flow threshold,
+cell probability threshold) recorded in `bench_data/context.json`. Every
+instance had to be internal, connected, free of holes and near the centre of
+the original crop. The medoid maximized summed intersection over union (IoU).
+Views with IoU at least 0.70 to the medoid voted on each pixel. Ties and a
+disconnected or perforated consensus used the medoid for tied pixels or the
+entire mask respectively. At least two views had to agree.
+
+After visual AI grading, we screened against the published related-model
+outlines. The download requires GOOD, at least two agreeing views, Dice at
+least 0.85 and a strict Dice increase for earlier masks. This exploratory
+rule is specific to this retrospective comparison. Its results cannot be
+used as an unbiased accuracy estimate or a human inspection. All 74 decisions
+are logged. Only the 9 improved and 22 recovered proposals are exported as
+selected masks. The 43 other cases remain unresolved.
+
 ## Research workbench
 
 The workbench provides paired review agreement, complete recording summaries,

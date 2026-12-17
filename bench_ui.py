@@ -13,7 +13,7 @@ from PIL import Image
 import public_bench as b
 
 NAME = 'Public data checks'
-SECTIONS = ['DPC archive', 'New DPC crop', 'Motion study', 'RT-DC geometry', 'Camera & scale']
+SECTIONS = ['DPC archive', 'New DPC crop', 'Motion study', 'RT-DC geometry', 'Camera & scale', 'Wider-field review']
 POOLS = ['49 AI reviews', 'Major errors', 'Uncertain', 'Minor errors', 'Good', 'All proposals', 'Withheld', 'All 200 cases']
 
 
@@ -32,7 +32,9 @@ def introduction():
         st.write('Explore 49 AI reviews, run a new DPC crop on the host CPU, or repeat the motion and geometry studies.')
         for col, label in zip(st.columns(4), SECTIONS[:4]):
             col.button(label, on_click=jump, args=(NAME, label), use_container_width=True)
-        st.caption('125 proposals from 200 crops · 75 withheld · AI review never supplies human approval.')
+        st.caption('First Cellpose run · 125 proposals from 200 crops · 75 withheld. AI review never supplies human approval.')
+        st.button('Wider-field review', on_click=jump, args=(NAME, SECTIONS[5]))
+        st.write('9 improved proposals and 22 recovered cases · 43 unresolved. Compare all 74 outcomes and download the selected masks.')
 
 
 @st.cache_resource(show_spinner=False)
@@ -214,6 +216,72 @@ def geometry_page():
     st.button('Open mechanical reference study', on_click=jump, args=('Research workbench','Mechanical references'))
 
 
+def context_page():
+    import zipfile
+    data = json.loads(b.asset('context.json'))
+    rows = data['rows']
+    archive = {r['code']: r for r in b.archive()['rows']}
+    picks = {'Improved', 'Recovered'}
+    improved = sum(r['decision'] == 'Improved' for r in rows)
+    recovered = sum(r['decision'] == 'Recovered' for r in rows)
+    st.subheader('One wider-field pass')
+    st.write('Using the original public microscope fields, we tried four fixed views per case. The results below are precomputed for these 74 crops. The first run and its grades stay in DPC archive.')
+    for col, label, value in zip(st.columns(3), ['Improved', 'Recovered', 'Unresolved'], [f'{improved} of 29', f'{recovered} of 45', 74-improved-recovered]):
+        col.metric(label, value)
+    st.caption('AI visual screening only. No human approval. The published outlines came from the same model family. This comparison cannot establish independent accuracy.')
+    with st.expander('How cases were selected'):
+        st.write(data['criteria'])
+        st.write('The model ran on 112, 192, 160 and 208 pixel windows. Each vote used a connected central candidate inside the original crop. Candidates with at least 0.70 intersection over union with the most representative mask voted on each pixel. Ties used that representative mask.')
+        st.write('Withheld means fewer than two agreeing views. Needs review means the visual grade or overlap fell short. Keep original means a visually plausible revision failed to improve overlap. These decisions never replace any earlier file.')
+    st.caption('[Shrestha et al., erythroSight (2024)](https://doi.org/10.20383/103.0916) · CC BY 4.0 · derived masks and AI review.')
+    options = ['Selected proposals','Improved','Recovered','Unresolved','All 74 cases']
+    def match(r, group):
+        if group == options[0]:
+            return r['decision'] in picks
+        if group == 'Unresolved':
+            return r['decision'] not in picks
+        return group == options[-1] or r['decision'] == group
+    left, right = st.columns(2)
+    group = left.selectbox('Outcome', [g for g in options if any(match(r, g) for r in rows)])
+    cases = {r['code']:r for r in rows if match(r, group)}
+    code = right.selectbox('Comparison case', list(cases), key='context_code_' + group)
+    record = cases[code]
+    source, old = b.fetch(archive[code])
+    if b.sha(source) != record['source']:
+        raise ValueError('Original crop mismatch.')
+    x = b.decode(source)
+    st.write(f"**{code} · {record['decision']}** · {record['support']} of 4 views agree")
+    if old is not None:
+        display(b.panel(x, old), 'Earlier proposal · ' + record['previous'] + f" · Dice {record['previous_dice']:.3f}")
+    else:
+        st.caption('Earlier outcome · neither workflow returned a mask.')
+    with zipfile.ZipFile(io.BytesIO(b.asset('context.zip'))) as z:
+        def load_mask(r):
+            raw = z.read(r['code'] + '.png')
+            if b.sha(raw) != r['sha256']:
+                raise ValueError('Wider-field mask mismatch.')
+            return raw
+        if 'sha256' in record:
+            out = load_mask(record)
+            pic = b.panel(x, out)
+            display(pic, f"Wider field · source / mask / outline · Dice {record['dice']:.3f}")
+        else:
+            display(x, 'Original source · no qualifying central instance')
+        st.info('AI review · **' + record['grade'] + '** · ' + record['note'])
+        if record['decision'] in picks:
+            grade_form(code, source, out, pic, record, 'Wider-field proposal · AI screened')
+        else:
+            st.warning('No replacement selected. This case is excluded from the proposal download.')
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, 'w') as package:
+            package.writestr('all_74_decisions.json', json.dumps(data, indent=2))
+            for r in rows:
+                if r['decision'] in picks:
+                    package.writestr('proposals/' + r['code'] + '.png', load_mask(r))
+    st.download_button('Download selected proposals and 74 decisions', buf.getvalue(), 'wider_field.zip', 'application/zip', on_click='ignore')
+    st.caption('This batch contains AI-screened proposals and the complete decision log. Download any separate human review using the individual case button.')
+
+
 def page(epoch):
     st.header(NAME)
     label = st.radio('Public workflow', SECTIONS, horizontal=True, key=f'bench_section_{epoch}')
@@ -227,6 +295,8 @@ def page(epoch):
         motion_page()
     elif label == SECTIONS[3]:
         geometry_page()
+    elif label == SECTIONS[5]:
+        context_page()
     else:
         st.subheader('Camera controls and physical scale')
         st.write('Use independently confirmed positive and negative sequences from the same setup. Preserve resolution, optics and frame rate. Record onset independently. Keep long or private recordings on the desktop.')
