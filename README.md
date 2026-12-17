@@ -1,11 +1,46 @@
-# MicroStructAI Research Cloud v5.1 · Research Use Only
+# MicroStructAI Research Cloud v5.2 · Research candidate
 
-Separate research release with documented limitations. The existing stable
-v5.0 and Native v1.1 applications remain independent. All 26 hosted workflow
-checks passed cumulatively on 17 December 2026, including separate browser
-sessions, supplied clot masks, Native review outcomes and a changing same-cell
-DPC sequence. The checks cover implemented workflows within tested limits.
-They do not establish biological or clinical validity.
+This independent research candidate builds on v5.1. The earlier 26 hosted
+workflow passes apply to v5.1. This candidate has its own acceptance record.
+
+## Research workbench
+
+The workbench provides paired review agreement, complete recording summaries,
+grouped classification and regression studies, and stage micrometer scale
+estimates. Each page has a synthetic file template and a downloadable JSON
+result. A group represents a donor or experiment. Keep related observations
+together. Use independent labels and measured descriptors. Never use targets,
+donor identity, outcome proxies or post-outcome values as predictors.
+
+The models are fitted only for a supplied evaluation. Every group is left out
+once. These pages do not assign mechanisms or infer mechanical properties from
+new images. All results are exploratory. No external API or paid inference
+is used. The existing Native model has a different scope from Astra-M2.
+
+## Local whole-recording companion
+
+Use the pinned environment locally. Run `python local_batch.py jobs.json` in
+this directory. A manifest is a JSON array, for example
+
+```json
+[{"id":"R01","source":"/data/run01","prefix":"frame_","fps":1,"out":"/data/results"}]
+```
+
+Use a neutral run code. An optional preset path selects a camera JSON.
+Use the exact prefix preceding the frame numbers. Preserve the full source.
+Only one numbered sequence per job is accepted. For local AVI, MOV or MP4
+supply the path and documented rate. Verify video decoding against the source
+before research use. For lossless native acquisition prefer original frames.
+The default budget is 60 million pixels per complete run. Memory use depends
+on image content. Use one worker unless sufficient RAM is available. The tool
+reuses verified completed runs and restarts an interrupted recording from its
+beginning. A gap, timing mismatch or resource limit blocks a partial result.
+Each ZIP includes private filenames, panels, hashes and measurements.
+Extract the ZIP before opening the HTML report.
+
+Run `python local_tools.py /data/results` to create summary.json. Verify codes
+and content before importing the summary into the workbench. Keep credentials,
+private images and full research archives off the public server.
 
 ## Dynamic reports from Native observations
 

@@ -10,18 +10,19 @@ import backend as b
 import reporting as rpt
 import extensions as ext
 import extended_ui as xui
+import workbench
 
 st.set_page_config(page_title='MicroStructAI · Research Cloud',page_icon='🔬',layout='wide')
 MODES=['Home','RBC Morphology','RBC Aggregation / Spatial Structure','Temporal / Video Analysis','Deformation / Dynamic Morphology','General Structural Analysis','Ground-Truth / Validation','Reports / Exports','Scientific foundation','Evidence & limitations']
 BADGES={MODES[1]:'SUPERVISED RUO — INTERNALLY VALIDATED',MODES[2]:'RESEARCH / EXPLORATORY STRUCTURAL ANALYSIS',MODES[3]:'RESEARCH USE — TEMPORAL STRUCTURAL ANALYSIS',MODES[4]:'IMAGE-DERIVED DEFORMATION / DYNAMIC MORPHOLOGY',MODES[5]:'GENERAL RESEARCH STRUCTURAL ANALYSIS',MODES[6]:'RESEARCH REFERENCE COMPARISON — REFERENCE QUALITY IS USER-SUPPLIED'}
 LIMITS={MODES[1]:'Centred native 96 × 96 grayscale DPC single-cell crops only. Internal evidence is MIXED; mandatory human approval. Not universal segmentation.',MODES[2]:'Image-derived RBC aggregation/spatial-structure metrics. Independent rheological validation has not been established (NO_DEFENSIBLE_PAIRING). Not RheoScan equivalence, diagnosis or yield stress.',MODES[3]:'Recording-relative structural trajectories. Frames are not independent cells. Event-relative timing requires documented time, event and baseline support.',MODES[4]:'Not validated as direct membrane stiffness or mechanical deformability measurement. Supplied same-cell identity is required; no automatic tracking or mechanical inference.',MODES[5]:'Connected regions are not recognised physical objects. Generic experimental threshold proposals require review. Xi is not automatically particle or aggregate diameter.',MODES[6]:'Agreement with a supplied reference is not automatically independent segmentation ground truth. Native-pixel comparisons only; no silent registration or repair.'}
-MODES+=xui.NAMES
+MODES=MODES+list(xui.NAMES)+[workbench.NAME]
 BADGES.update(xui.BADGES);LIMITS.update(xui.LIMITS)
 if 'session_id' not in st.session_state:st.session_state.session_id=str(uuid.uuid4())
 if 'exports' not in st.session_state:st.session_state.exports={}
 if 'epoch' not in st.session_state:st.session_state.epoch=0
 st.sidebar.title('MicroStructAI')
-st.sidebar.caption('Research Cloud v5.1 · Research Use Only')
+st.sidebar.caption('Research Cloud v5.2 · Candidate · Research Use Only')
 mode=st.sidebar.radio('Analysis mode',MODES,key='navigation' if not st.session_state.epoch else f'navigation_{st.session_state.epoch}')
 st.sidebar.caption('€0 native inference · no external AI API. Uploads go to the Streamlit host, not an inference provider. Use authorised, non-identifiable research data only.')
 st.sidebar.warning('Research Use Only. Do not upload protected health information (PHI), patient identifiers or confidential data.')
@@ -590,11 +591,11 @@ def validation_page():
         export_view(MODES[6],table,{'input_count':2+bool(original),'analysed_count':1,'reference_provenance':evidence,'prediction_sha256':b.native.sha_bytes(pred.getvalue()),'reference_sha256':b.native.sha_bytes(ref.getvalue()),'original_sha256':b.native.sha_bytes(original.getvalue()) if original else None},figures)
 
 def acceptance_status():
-    st.success('**26/26 hosted workflow checks passed** · 17 December 2026')
-    st.caption('Cumulative v5.1 software tests covered separate browser sessions, supplied clot masks, Native review decisions and a six-frame same-cell sequence. Research use only. These checks do not establish clinical validity.')
+    st.info('**v5.2 research candidate** · Open Research workbench to compare reviews, inspect full recording summaries or evaluate a study.')
+    st.caption('The 26/26 hosted checks apply to v5.1. They covered separate browser sessions, supplied clot masks, Native review decisions and a six-frame same-cell sequence. Research use only. These checks do not establish clinical validity.')
 
 def home():
-    st.title('MicroStructAI');st.subheader('Quantitative Microscopy & RBC Image Analysis');st.caption('Research Use Only · Research Cloud v5.1')
+    st.title('MicroStructAI');st.subheader('Quantitative Microscopy & RBC Image Analysis');st.caption('Research Use Only · Research Cloud v5.2 · Candidate')
     acceptance_status()
     st.write('Choose an analysis in the sidebar. For a tracked cell, review each frame in **RBC Morphology**, then choose **Approved native observations** in **Deformation / Dynamic Morphology**. The report includes the full Native review history.')
     st.info('Camera calibration is available in the sidebar. Compare candidate settings, inspect control overlays and download a research preset. No preset is applied automatically.')
@@ -613,7 +614,8 @@ try:
     # Early returns (removed input, withdrawn consent) must not leave a stale export.
     if mode in MODES[1:7] or mode in xui.PAGES or mode==xui.NAMES[3]:
         st.session_state.exports.pop(mode,None)
-    if mode==MODES[0]:home()
+    if mode==workbench.NAME:workbench.page(st.session_state.epoch)
+    elif mode==MODES[0]:home()
     elif mode==MODES[1]:morphology_page()
     elif mode in (MODES[2],xui.NAMES[4],xui.NAMES[12],xui.research.CAMERA,xui.research.HANDOFF,xui.camera.NAME):
         # Empty the previous download area before expensive diagnostics start.
@@ -653,7 +655,7 @@ try:
     else:
         st.header('Evidence & limitations')
         acceptance_status()
-        st.write('The 26 checks cover implemented workflows within their tested limits. The feature inventory includes 119 implemented features, three partly supported features and two concepts without inference models.')
+        st.write('The v5.2 workbench adds grouped evaluations for supplied study tables. No mechanism classifier or mechanical predictor is validated for use.')
         st.subheader('Native model — live free inference')
         st.write('Internal test: 454 cells / 5 held-out participants from one previously used dataset. Final refined participant-macro Dice 0.94571; IoU 0.90175. Public algorithmic references, not manual ground truth. Blinded audit: 43 GOOD, 6 MINOR_ERROR, 1 MAJOR_ERROR (49/50 acceptable). QC missed the major error; every mask requires human approval. Internal evidence remains MIXED.')
         st.subheader('Astra-M2 — externally evaluated historical reference workflow')
